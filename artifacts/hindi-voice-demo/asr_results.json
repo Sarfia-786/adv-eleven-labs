@@ -1,0 +1,2897 @@
+{
+  "status": "partial",
+  "audit_pipeline_version": "hi-unicode-windows-v3",
+  "asr_model": "OpenAI Whisper small multilingual, full-precision ONNX conversion",
+  "asr_model_source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2",
+  "asr_model_license": "MIT (Whisper weights)",
+  "runtime": "sherpa-onnx",
+  "runtime_version": "2.0.3",
+  "unicode_runtime_note": "Runtime 1.13.6 deleted partial UTF-8 tokens during Whisper result conversion. ASR uses isolated 2.0.3, whose upstream fix concatenates tokens before Unicode normalization.",
+  "unicode_fix_source": "https://github.com/k2-fsa/sherpa-onnx/blob/v2.0.3/sherpa-onnx/csrc/offline-recognizer-whisper-impl.h",
+  "model_sha256": {
+    "encoder": "119bd1e8ba0524baee1687f6b22bf0abd2fe539549cd000734edbca81c66751e",
+    "decoder": "a4165cca5c77e381938c0e111032a384901b1e434ae2ad948859035392d21d2c",
+    "tokens": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126"
+  },
+  "language": "hi",
+  "task": "transcribe",
+  "provider": "cpu",
+  "num_threads": 2,
+  "max_tokens_per_second": 30,
+  "reference_file": "reference.txt",
+  "reference_sha256": "fe774484e7e13b166abe00bea079b4b5c4d8f0a6167b966da4c097ca2137bc33",
+  "reference_word_count": 118,
+  "evaluated_candidate_count": 3,
+  "missing_expected_candidates": [],
+  "cached_candidates_this_run": 3,
+  "diagnostic_attempts": [
+    {
+      "status": "partial",
+      "audit_pipeline_version": "hi-contiguous-windows-v2",
+      "asr_model": "OpenAI Whisper base multilingual, full-precision ONNX conversion",
+      "asr_model_source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.tar.bz2",
+      "asr_model_license": "MIT (Whisper weights)",
+      "runtime": "sherpa-onnx",
+      "runtime_version": "1.13.6",
+      "model_sha256": {
+        "encoder": "5a6b87cb313993f6c9fefec9e7027556f6cb30becddf49655bee36c50ecc12d7",
+        "decoder": "8a12c3f6ad65bb5b86d7e6eccc302378f20f9fb2df6cb10747c62895da7ac194",
+        "tokens": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126"
+      },
+      "language": "hi",
+      "task": "transcribe",
+      "provider": "cpu",
+      "num_threads": 2,
+      "reference_file": "reference.txt",
+      "reference_sha256": "fe774484e7e13b166abe00bea079b4b5c4d8f0a6167b966da4c097ca2137bc33",
+      "reference_word_count": 118,
+      "evaluated_candidate_count": 2,
+      "missing_expected_candidates": [
+        "kokoro_female.wav",
+        "kokoro_male.wav"
+      ],
+      "cached_candidates_this_run": 0,
+      "audio_seconds_evaluated": 81.0384126984127,
+      "decode_seconds_total": 17.896865254999284,
+      "model_load_seconds_this_run": 1.6552493359995424,
+      "wall_seconds_this_run": 19.572099334000086,
+      "cpu_seconds_this_run": 36.271744998,
+      "peak_process_ram_bytes_this_run": 914325504,
+      "normalization": "Unicode NFC, lowercase, Unicode punctuation and symbols replaced with spaces, whitespace tokenization. Devanagari vowel signs, combining marks, letters and digits are preserved. Standard Levenshtein S/D/I word alignment, with substitution/deletion/insertion tie order.",
+      "segmentation": "Contiguous windows of at most 27 seconds cover every input sample. Cuts use the lowest-energy 100ms interval between 20 and 27 seconds. Windows have no overlap. Each receives a separate Whisper stream, avoiding sherpa-onnx's first-30-seconds-only truncation.",
+      "limitations": "This small multilingual ASR model makes recognition mistakes. Hindi spelling variants, word boundaries, loanwords and phonetic spellings can increase WER despite intelligible speech. WER measures agreement with the written reference, not naturalness, accent authenticity, voice quality or a subjective listening score.",
+      "candidates": [
+        {
+          "file": "piper_female.wav",
+          "audio_sha256": "56da8b619f724833f83241b27d55d372b1ef6e0b63bc16fd264c1aafddba662b",
+          "reference": "नमस्कार! आपका स्वागत है। आज हम अमेज़न के वर्षावनों की एक छोटी सी यात्रा पर चलेंगे। सुबह की पहली किरण पेड़ों की पत्तियों पर पड़ती है, तो पूरा जंगल जैसे जाग उठता है। कहीं पक्षी चहचहा रहे हैं, तो कहीं नदी का पानी धीरे-धीरे बह रहा है। क्या आपने कभी सोचा है कि एक जंगल हमारी ज़िंदगी से कितना गहरा जुड़ा होता है? पेड़ पानी के चक्र में मदद करते हैं, अनेक जीवों को घर देते हैं और वातावरण में कार्बन का संतुलन बनाए रखने में भूमिका निभाते हैं। इस अनमोल दुनिया की रक्षा करना हम सबकी ज़िम्मेदारी है। आइए, प्रकृति को समझें, उसकी विविधता का सम्मान करें और आने वाली पीढ़ियों के लिए उसे सँजोकर रखें।",
+          "hypothesis": "نمستار آپ کا سوگت ہے, آج ہم عمیزن کے ورشاوانوں کی ایک چھوٹیسی یاترا پر چلیں گے, سبھا کی پہلی کی رنپیوں کی پتیوں پر پھی ہے تو پورا جنگر جیسے جاں اٹھتا ہے, کہی پکشی چہچھا رہے ہیں تو کہی ندی کا پانی دھیلے دھیلے بہ پی پانی کے چکھر میں مدد کرتے ہیں, آنے جیوں کو گھر دیتے ہیں اور واطعہرہ میں کاربن کا سنتلن بنائے رکھنے میں بھومیکہ نبہتے ہیں. اس آنمول, دنیا کی رکشا کرنا, ہم سب کی زمیداری ہے. آئی پرکریٹی کو سمجھے اس کی ویدھتا کا",
+          "sample_rate": 22050,
+          "duration_seconds": 44.92907029478458,
+          "decode_seconds": 10.007285312000022,
+          "asr_real_time_factor": 0.22273519675215,
+          "audio_coverage_seconds": 44.92907029478458,
+          "chunks": [
+            {
+              "start_seconds": 0.0,
+              "end_seconds": 23.548390022675736,
+              "decode_seconds": 4.939516978000029,
+              "hypothesis": "نمستار آپ کا سوگت ہے, آج ہم عمیزن کے ورشاوانوں کی ایک چھوٹیسی یاترا پر چلیں گے, سبھا کی پہلی کی رنپیوں کی پتیوں پر پھی ہے تو پورا جنگر جیسے جاں اٹھتا ہے, کہی پکشی چہچھا رہے ہیں تو کہی ندی کا پانی دھیلے دھیلے بہ"
+            },
+            {
+              "start_seconds": 23.548390022675736,
+              "end_seconds": 44.92907029478458,
+              "decode_seconds": 4.30597627699899,
+              "hypothesis": "پی پانی کے چکھر میں مدد کرتے ہیں, آنے جیوں کو گھر دیتے ہیں اور واطعہرہ میں کاربن کا سنتلن بنائے رکھنے میں بھومیکہ نبہتے ہیں. اس آنمول, دنیا کی رکشا کرنا, ہم سب کی زمیداری ہے. آئی پرکریٹی کو سمجھے اس کی ویدھتا کا"
+            }
+          ],
+          "reference_words": 118,
+          "hypothesis_words": 92,
+          "substitutions": 92,
+          "deletions": 26,
+          "insertions": 0,
+          "errors": 118,
+          "word_error_rate": 1.0,
+          "operations": [
+            {
+              "operation": "deletion",
+              "reference": "नमस्कार",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "आपका",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "स्वागत",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "है",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "आज",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "हम",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "अमेज़न",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "के",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "वर्षावनों",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "की",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "एक",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "छोटी",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "सी",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "यात्रा",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पर",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "चलेंगे",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "सुबह",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "की",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पहली",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "किरण",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पेड़ों",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "की",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पत्तियों",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पर",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पड़ती",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "है",
+              "hypothesis": ""
+            },
+            {
+              "operation": "substitution",
+              "reference": "तो",
+              "hypothesis": "نمستار"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पूरा",
+              "hypothesis": "آپ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "जंगल",
+              "hypothesis": "کا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "जैसे",
+              "hypothesis": "سوگت"
+            },
+            {
+              "operation": "substitution",
+              "reference": "जाग",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "उठता",
+              "hypothesis": "آج"
+            },
+            {
+              "operation": "substitution",
+              "reference": "है",
+              "hypothesis": "ہم"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कहीं",
+              "hypothesis": "عمیزن"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पक्षी",
+              "hypothesis": "کے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "चहचहा",
+              "hypothesis": "ورشاوانوں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रहे",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हैं",
+              "hypothesis": "ایک"
+            },
+            {
+              "operation": "substitution",
+              "reference": "तो",
+              "hypothesis": "چھوٹیسی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कहीं",
+              "hypothesis": "یاترا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "नदी",
+              "hypothesis": "پر"
+            },
+            {
+              "operation": "substitution",
+              "reference": "का",
+              "hypothesis": "چلیں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पानी",
+              "hypothesis": "گے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "धीरे",
+              "hypothesis": "سبھا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "धीरे",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "बह",
+              "hypothesis": "پہلی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रहा",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "है",
+              "hypothesis": "رنپیوں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "क्या",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "आपने",
+              "hypothesis": "پتیوں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कभी",
+              "hypothesis": "پر"
+            },
+            {
+              "operation": "substitution",
+              "reference": "सोचा",
+              "hypothesis": "پھی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "है",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कि",
+              "hypothesis": "تو"
+            },
+            {
+              "operation": "substitution",
+              "reference": "एक",
+              "hypothesis": "پورا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "जंगल",
+              "hypothesis": "جنگر"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हमारी",
+              "hypothesis": "جیسے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "ज़िंदगी",
+              "hypothesis": "جاں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "से",
+              "hypothesis": "اٹھتا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कितना",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "गहरा",
+              "hypothesis": "کہی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "जुड़ा",
+              "hypothesis": "پکشی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "होता",
+              "hypothesis": "چہچھا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "है",
+              "hypothesis": "رہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पेड़",
+              "hypothesis": "ہیں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पानी",
+              "hypothesis": "تو"
+            },
+            {
+              "operation": "substitution",
+              "reference": "के",
+              "hypothesis": "کہی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "चक्र",
+              "hypothesis": "ندی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "में",
+              "hypothesis": "کا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "मदद",
+              "hypothesis": "پانی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "करते",
+              "hypothesis": "دھیلے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हैं",
+              "hypothesis": "دھیلے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "अनेक",
+              "hypothesis": "بہ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "जीवों",
+              "hypothesis": "پی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "को",
+              "hypothesis": "پانی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "घर",
+              "hypothesis": "کے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "देते",
+              "hypothesis": "چکھر"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हैं",
+              "hypothesis": "میں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "और",
+              "hypothesis": "مدد"
+            },
+            {
+              "operation": "substitution",
+              "reference": "वातावरण",
+              "hypothesis": "کرتے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "में",
+              "hypothesis": "ہیں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कार्बन",
+              "hypothesis": "آنے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "का",
+              "hypothesis": "جیوں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "संतुलन",
+              "hypothesis": "کو"
+            },
+            {
+              "operation": "substitution",
+              "reference": "बनाए",
+              "hypothesis": "گھر"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रखने",
+              "hypothesis": "دیتے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "में",
+              "hypothesis": "ہیں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "भूमिका",
+              "hypothesis": "اور"
+            },
+            {
+              "operation": "substitution",
+              "reference": "निभाते",
+              "hypothesis": "واطعہرہ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हैं",
+              "hypothesis": "میں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "इस",
+              "hypothesis": "کاربن"
+            },
+            {
+              "operation": "substitution",
+              "reference": "अनमोल",
+              "hypothesis": "کا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "दुनिया",
+              "hypothesis": "سنتلن"
+            },
+            {
+              "operation": "substitution",
+              "reference": "की",
+              "hypothesis": "بنائے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रक्षा",
+              "hypothesis": "رکھنے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "करना",
+              "hypothesis": "میں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हम",
+              "hypothesis": "بھومیکہ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "सबकी",
+              "hypothesis": "نبہتے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "ज़िम्मेदारी",
+              "hypothesis": "ہیں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "है",
+              "hypothesis": "اس"
+            },
+            {
+              "operation": "substitution",
+              "reference": "आइए",
+              "hypothesis": "آنمول"
+            },
+            {
+              "operation": "substitution",
+              "reference": "प्रकृति",
+              "hypothesis": "دنیا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "को",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "समझें",
+              "hypothesis": "رکشا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "उसकी",
+              "hypothesis": "کرنا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "विविधता",
+              "hypothesis": "ہم"
+            },
+            {
+              "operation": "substitution",
+              "reference": "का",
+              "hypothesis": "سب"
+            },
+            {
+              "operation": "substitution",
+              "reference": "सम्मान",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "करें",
+              "hypothesis": "زمیداری"
+            },
+            {
+              "operation": "substitution",
+              "reference": "और",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "आने",
+              "hypothesis": "آئی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "वाली",
+              "hypothesis": "پرکریٹی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पीढ़ियों",
+              "hypothesis": "کو"
+            },
+            {
+              "operation": "substitution",
+              "reference": "के",
+              "hypothesis": "سمجھے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "लिए",
+              "hypothesis": "اس"
+            },
+            {
+              "operation": "substitution",
+              "reference": "उसे",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "सँजोकर",
+              "hypothesis": "ویدھتا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रखें",
+              "hypothesis": "کا"
+            }
+          ]
+        },
+        {
+          "file": "piper_male.wav",
+          "audio_sha256": "a2e22fedfabc59fb66bd1625de72d67c53eb254d118ec4b64284d0cdd67cf65f",
+          "reference": "नमस्कार! आपका स्वागत है। आज हम अमेज़न के वर्षावनों की एक छोटी सी यात्रा पर चलेंगे। सुबह की पहली किरण पेड़ों की पत्तियों पर पड़ती है, तो पूरा जंगल जैसे जाग उठता है। कहीं पक्षी चहचहा रहे हैं, तो कहीं नदी का पानी धीरे-धीरे बह रहा है। क्या आपने कभी सोचा है कि एक जंगल हमारी ज़िंदगी से कितना गहरा जुड़ा होता है? पेड़ पानी के चक्र में मदद करते हैं, अनेक जीवों को घर देते हैं और वातावरण में कार्बन का संतुलन बनाए रखने में भूमिका निभाते हैं। इस अनमोल दुनिया की रक्षा करना हम सबकी ज़िम्मेदारी है। आइए, प्रकृति को समझें, उसकी विविधता का सम्मान करें और आने वाली पीढ़ियों के लिए उसे सँजोकर रखें।",
+          "hypothesis": "نمسکار آپ کا سوگت ہے آج ہم عمزن کے وشاوانوں کی ایک چھوٹیسی یاترا پر چلیں گے سبھا کی پہلی قرن پیوں کی پتیوں پر پر پر تی ہے تو پورا جندل جیسے جاگورتتا ہے کہی پکشی چہچہ رہی ہیں تو کہی ندی کا پانی دھیرے دھیرے بہرہا ہے کہ آپ نے کبھی سوچا ہے کہ یہ جندل ہماری زند اس ان مول دنیا کی رکشا کرنا ہم سب کی زمداری ہے آئی ہے پرکرٹی کو سمجھیں اس کی ویدھتا کا سمان کریں اور آ",
+          "sample_rate": 22050,
+          "duration_seconds": 36.10934240362812,
+          "decode_seconds": 7.889579942999262,
+          "asr_real_time_factor": 0.21849137696305845,
+          "audio_coverage_seconds": 36.10934240362812,
+          "chunks": [
+            {
+              "start_seconds": 0.0,
+              "end_seconds": 26.59700680272109,
+              "decode_seconds": 5.414826412998082,
+              "hypothesis": "نمسکار آپ کا سوگت ہے آج ہم عمزن کے وشاوانوں کی ایک چھوٹیسی یاترا پر چلیں گے سبھا کی پہلی قرن پیوں کی پتیوں پر پر پر تی ہے تو پورا جندل جیسے جاگورتتا ہے کہی پکشی چہچہ رہی ہیں تو کہی ندی کا پانی دھیرے دھیرے بہرہا ہے کہ آپ نے کبھی سوچا ہے کہ یہ جندل ہماری زند"
+            },
+            {
+              "start_seconds": 26.59700680272109,
+              "end_seconds": 36.10934240362812,
+              "decode_seconds": 1.8773726979998173,
+              "hypothesis": "اس ان مول دنیا کی رکشا کرنا ہم سب کی زمداری ہے آئی ہے پرکرٹی کو سمجھیں اس کی ویدھتا کا سمان کریں اور آ"
+            }
+          ],
+          "reference_words": 118,
+          "hypothesis_words": 85,
+          "substitutions": 85,
+          "deletions": 33,
+          "insertions": 0,
+          "errors": 118,
+          "word_error_rate": 1.0,
+          "operations": [
+            {
+              "operation": "deletion",
+              "reference": "नमस्कार",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "आपका",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "स्वागत",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "है",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "आज",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "हम",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "अमेज़न",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "के",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "वर्षावनों",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "की",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "एक",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "छोटी",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "सी",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "यात्रा",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पर",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "चलेंगे",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "सुबह",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "की",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पहली",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "किरण",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पेड़ों",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "की",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पत्तियों",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पर",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पड़ती",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "है",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "तो",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "पूरा",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "जंगल",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "जैसे",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "जाग",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "उठता",
+              "hypothesis": ""
+            },
+            {
+              "operation": "deletion",
+              "reference": "है",
+              "hypothesis": ""
+            },
+            {
+              "operation": "substitution",
+              "reference": "कहीं",
+              "hypothesis": "نمسکار"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पक्षी",
+              "hypothesis": "آپ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "चहचहा",
+              "hypothesis": "کا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रहे",
+              "hypothesis": "سوگت"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हैं",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "तो",
+              "hypothesis": "آج"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कहीं",
+              "hypothesis": "ہم"
+            },
+            {
+              "operation": "substitution",
+              "reference": "नदी",
+              "hypothesis": "عمزن"
+            },
+            {
+              "operation": "substitution",
+              "reference": "का",
+              "hypothesis": "کے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पानी",
+              "hypothesis": "وشاوانوں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "धीरे",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "धीरे",
+              "hypothesis": "ایک"
+            },
+            {
+              "operation": "substitution",
+              "reference": "बह",
+              "hypothesis": "چھوٹیسی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रहा",
+              "hypothesis": "یاترا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "है",
+              "hypothesis": "پر"
+            },
+            {
+              "operation": "substitution",
+              "reference": "क्या",
+              "hypothesis": "چلیں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "आपने",
+              "hypothesis": "گے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कभी",
+              "hypothesis": "سبھا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "सोचा",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "है",
+              "hypothesis": "پہلی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कि",
+              "hypothesis": "قرن"
+            },
+            {
+              "operation": "substitution",
+              "reference": "एक",
+              "hypothesis": "پیوں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "जंगल",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हमारी",
+              "hypothesis": "پتیوں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "ज़िंदगी",
+              "hypothesis": "پر"
+            },
+            {
+              "operation": "substitution",
+              "reference": "से",
+              "hypothesis": "پر"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कितना",
+              "hypothesis": "پر"
+            },
+            {
+              "operation": "substitution",
+              "reference": "गहरा",
+              "hypothesis": "تی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "जुड़ा",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "होता",
+              "hypothesis": "تو"
+            },
+            {
+              "operation": "substitution",
+              "reference": "है",
+              "hypothesis": "پورا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पेड़",
+              "hypothesis": "جندل"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पानी",
+              "hypothesis": "جیسے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "के",
+              "hypothesis": "جاگورتتا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "चक्र",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "में",
+              "hypothesis": "کہی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "मदद",
+              "hypothesis": "پکشی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "करते",
+              "hypothesis": "چہچہ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हैं",
+              "hypothesis": "رہی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "अनेक",
+              "hypothesis": "ہیں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "जीवों",
+              "hypothesis": "تو"
+            },
+            {
+              "operation": "substitution",
+              "reference": "को",
+              "hypothesis": "کہی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "घर",
+              "hypothesis": "ندی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "देते",
+              "hypothesis": "کا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हैं",
+              "hypothesis": "پانی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "और",
+              "hypothesis": "دھیرے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "वातावरण",
+              "hypothesis": "دھیرے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "में",
+              "hypothesis": "بہرہا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "कार्बन",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "का",
+              "hypothesis": "کہ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "संतुलन",
+              "hypothesis": "آپ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "बनाए",
+              "hypothesis": "نے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रखने",
+              "hypothesis": "کبھی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "में",
+              "hypothesis": "سوچا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "भूमिका",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "निभाते",
+              "hypothesis": "کہ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हैं",
+              "hypothesis": "یہ"
+            },
+            {
+              "operation": "substitution",
+              "reference": "इस",
+              "hypothesis": "جندل"
+            },
+            {
+              "operation": "substitution",
+              "reference": "अनमोल",
+              "hypothesis": "ہماری"
+            },
+            {
+              "operation": "substitution",
+              "reference": "दुनिया",
+              "hypothesis": "زند"
+            },
+            {
+              "operation": "substitution",
+              "reference": "की",
+              "hypothesis": "اس"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रक्षा",
+              "hypothesis": "ان"
+            },
+            {
+              "operation": "substitution",
+              "reference": "करना",
+              "hypothesis": "مول"
+            },
+            {
+              "operation": "substitution",
+              "reference": "हम",
+              "hypothesis": "دنیا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "सबकी",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "ज़िम्मेदारी",
+              "hypothesis": "رکشا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "है",
+              "hypothesis": "کرنا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "आइए",
+              "hypothesis": "ہم"
+            },
+            {
+              "operation": "substitution",
+              "reference": "प्रकृति",
+              "hypothesis": "سب"
+            },
+            {
+              "operation": "substitution",
+              "reference": "को",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "समझें",
+              "hypothesis": "زمداری"
+            },
+            {
+              "operation": "substitution",
+              "reference": "उसकी",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "विविधता",
+              "hypothesis": "آئی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "का",
+              "hypothesis": "ہے"
+            },
+            {
+              "operation": "substitution",
+              "reference": "सम्मान",
+              "hypothesis": "پرکرٹی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "करें",
+              "hypothesis": "کو"
+            },
+            {
+              "operation": "substitution",
+              "reference": "और",
+              "hypothesis": "سمجھیں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "आने",
+              "hypothesis": "اس"
+            },
+            {
+              "operation": "substitution",
+              "reference": "वाली",
+              "hypothesis": "کی"
+            },
+            {
+              "operation": "substitution",
+              "reference": "पीढ़ियों",
+              "hypothesis": "ویدھتا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "के",
+              "hypothesis": "کا"
+            },
+            {
+              "operation": "substitution",
+              "reference": "लिए",
+              "hypothesis": "سمان"
+            },
+            {
+              "operation": "substitution",
+              "reference": "उसे",
+              "hypothesis": "کریں"
+            },
+            {
+              "operation": "substitution",
+              "reference": "सँजोकर",
+              "hypothesis": "اور"
+            },
+            {
+              "operation": "substitution",
+              "reference": "रखें",
+              "hypothesis": "آ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "reason": "Piper male first11.05s ASR window reached224tokens. This earlier candidate transcript includes ASR truncation and is retained for diagnostics.",
+      "asr_model": "OpenAI Whisper small multilingual, full-precision ONNX conversion",
+      "runtime_version": "2.0.3",
+      "candidate": {
+        "file": "piper_male.wav",
+        "audio_sha256": "a2e22fedfabc59fb66bd1625de72d67c53eb254d118ec4b64284d0cdd67cf65f",
+        "reference": "नमस्कार! आपका स्वागत है। आज हम अमेज़न के वर्षावनों की एक छोटी सी यात्रा पर चलेंगे। सुबह की पहली किरण पेड़ों की पत्तियों पर पड़ती है, तो पूरा जंगल जैसे जाग उठता है। कहीं पक्षी चहचहा रहे हैं, तो कहीं नदी का पानी धीरे-धीरे बह रहा है। क्या आपने कभी सोचा है कि एक जंगल हमारी ज़िंदगी से कितना गहरा जुड़ा होता है? पेड़ पानी के चक्र में मदद करते हैं, अनेक जीवों को घर देते हैं और वातावरण में कार्बन का संतुलन बनाए रखने में भूमिका निभाते हैं। इस अनमोल दुनिया की रक्षा करना हम सबकी ज़िम्मेदारी है। आइए, प्रकृति को समझें, उसकी विविधता का सम्मान करें और आने वाली पीढ़ियों के लिए उसे सँजोकर रखें।",
+        "hypothesis": "नमस्कार आपका स्वागत है आज हम आमिजन के वर्शावनो की एक चोटी सी यात्रा पर चलिने सुबहा की पहली किरन पेरों की पत्तियों पर परती है तो पुरा जंगल जैसे जाग उट्ता है कही पुश्वाग पुश्वाग पुश्वाग पुश्वाग पुश्वाग प पक्षी चट्छा रही हैं, तो कही नदी का पाने दिरे दिरे बहरा है. क्या अपने कभी सुचा है कि जंदल हमारी जिन्दिए से कितना गेरा जुडा हुता है? तेर पानी के चकर में मददद करते हैं, अनेक जीवों को गर देते हैं. और वादावरन में कारबन का संटुलन बनाई रकने में बूमिका निबाते हैं. इस अन्मोल दुन्या की रक्षा करना हम सब की जिम्मदारी है. आई ये प्रक्रती को समजें, उसकी विविद्टा का सम्मान करें और आने बाली पीडियो किलिय उसे संजोकर रक्फें.",
+        "sample_rate": 22050,
+        "duration_seconds": 36.10934240362812,
+        "decode_seconds": 74.2557809960017,
+        "asr_real_time_factor": 2.0564146576244706,
+        "audio_coverage_seconds": 36.10934240362812,
+        "hypothesis_script_counts": {
+          "devanagari_codepoints": 479,
+          "arabic_codepoints": 0
+        },
+        "script_matches_devanagari_reference": true,
+        "chunks": [
+          {
+            "start_seconds": 0.0,
+            "end_seconds": 11.049523809523809,
+            "decode_seconds": 26.40826399800062,
+            "reported_language": "hi",
+            "hypothesis": "नमस्कार आपका स्वागत है आज हम आमिजन के वर्शावनो की एक चोटी सी यात्रा पर चलिने सुबहा की पहली किरन पेरों की पत्तियों पर परती है तो पुरा जंगल जैसे जाग उट्ता है कही पुश्वाग पुश्वाग पुश्वाग पुश्वाग पुश्वाग प"
+          },
+          {
+            "start_seconds": 11.049523809523809,
+            "end_seconds": 22.648798185941043,
+            "decode_seconds": 22.47133342899906,
+            "reported_language": "hi",
+            "hypothesis": "पक्षी चट्छा रही हैं, तो कही नदी का पाने दिरे दिरे बहरा है. क्या अपने कभी सुचा है कि जंदल हमारी जिन्दिए से कितना गेरा जुडा हुता है? तेर पानी के चकर में मददद करते हैं, अनेक जीवों को गर देते हैं."
+          },
+          {
+            "start_seconds": 22.648798185941043,
+            "end_seconds": 36.10934240362812,
+            "decode_seconds": 25.099802434000594,
+            "reported_language": "hi",
+            "hypothesis": "और वादावरन में कारबन का संटुलन बनाई रकने में बूमिका निबाते हैं. इस अन्मोल दुन्या की रक्षा करना हम सब की जिम्मदारी है. आई ये प्रक्रती को समजें, उसकी विविद्टा का सम्मान करें और आने बाली पीडियो किलिय उसे संजोकर रक्फें."
+          }
+        ],
+        "reference_words": 118,
+        "hypothesis_words": 123,
+        "substitutions": 49,
+        "deletions": 3,
+        "insertions": 8,
+        "errors": 60,
+        "word_error_rate": 0.5084745762711864,
+        "operations": [
+          {
+            "operation": "substitution",
+            "reference": "अमेज़न",
+            "hypothesis": "आमिजन"
+          },
+          {
+            "operation": "substitution",
+            "reference": "वर्षावनों",
+            "hypothesis": "वर्शावनो"
+          },
+          {
+            "operation": "substitution",
+            "reference": "छोटी",
+            "hypothesis": "चोटी"
+          },
+          {
+            "operation": "substitution",
+            "reference": "चलेंगे",
+            "hypothesis": "चलिने"
+          },
+          {
+            "operation": "substitution",
+            "reference": "सुबह",
+            "hypothesis": "सुबहा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "किरण",
+            "hypothesis": "किरन"
+          },
+          {
+            "operation": "substitution",
+            "reference": "पेड़ों",
+            "hypothesis": "पेरों"
+          },
+          {
+            "operation": "substitution",
+            "reference": "पड़ती",
+            "hypothesis": "परती"
+          },
+          {
+            "operation": "substitution",
+            "reference": "पूरा",
+            "hypothesis": "पुरा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "उठता",
+            "hypothesis": "उट्ता"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "कही"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "पुश्वाग"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "पुश्वाग"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "पुश्वाग"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "पुश्वाग"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "पुश्वाग"
+          },
+          {
+            "operation": "substitution",
+            "reference": "कहीं",
+            "hypothesis": "प"
+          },
+          {
+            "operation": "substitution",
+            "reference": "चहचहा",
+            "hypothesis": "चट्छा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "रहे",
+            "hypothesis": "रही"
+          },
+          {
+            "operation": "substitution",
+            "reference": "कहीं",
+            "hypothesis": "कही"
+          },
+          {
+            "operation": "deletion",
+            "reference": "पानी",
+            "hypothesis": ""
+          },
+          {
+            "operation": "substitution",
+            "reference": "धीरे",
+            "hypothesis": "पाने"
+          },
+          {
+            "operation": "substitution",
+            "reference": "धीरे",
+            "hypothesis": "दिरे"
+          },
+          {
+            "operation": "substitution",
+            "reference": "बह",
+            "hypothesis": "दिरे"
+          },
+          {
+            "operation": "substitution",
+            "reference": "रहा",
+            "hypothesis": "बहरा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "आपने",
+            "hypothesis": "अपने"
+          },
+          {
+            "operation": "substitution",
+            "reference": "सोचा",
+            "hypothesis": "सुचा"
+          },
+          {
+            "operation": "deletion",
+            "reference": "एक",
+            "hypothesis": ""
+          },
+          {
+            "operation": "substitution",
+            "reference": "जंगल",
+            "hypothesis": "जंदल"
+          },
+          {
+            "operation": "substitution",
+            "reference": "ज़िंदगी",
+            "hypothesis": "जिन्दिए"
+          },
+          {
+            "operation": "substitution",
+            "reference": "गहरा",
+            "hypothesis": "गेरा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "जुड़ा",
+            "hypothesis": "जुडा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "होता",
+            "hypothesis": "हुता"
+          },
+          {
+            "operation": "substitution",
+            "reference": "पेड़",
+            "hypothesis": "तेर"
+          },
+          {
+            "operation": "substitution",
+            "reference": "चक्र",
+            "hypothesis": "चकर"
+          },
+          {
+            "operation": "substitution",
+            "reference": "मदद",
+            "hypothesis": "मददद"
+          },
+          {
+            "operation": "substitution",
+            "reference": "घर",
+            "hypothesis": "गर"
+          },
+          {
+            "operation": "substitution",
+            "reference": "वातावरण",
+            "hypothesis": "वादावरन"
+          },
+          {
+            "operation": "substitution",
+            "reference": "कार्बन",
+            "hypothesis": "कारबन"
+          },
+          {
+            "operation": "substitution",
+            "reference": "संतुलन",
+            "hypothesis": "संटुलन"
+          },
+          {
+            "operation": "substitution",
+            "reference": "बनाए",
+            "hypothesis": "बनाई"
+          },
+          {
+            "operation": "substitution",
+            "reference": "रखने",
+            "hypothesis": "रकने"
+          },
+          {
+            "operation": "substitution",
+            "reference": "भूमिका",
+            "hypothesis": "बूमिका"
+          },
+          {
+            "operation": "substitution",
+            "reference": "निभाते",
+            "hypothesis": "निबाते"
+          },
+          {
+            "operation": "substitution",
+            "reference": "अनमोल",
+            "hypothesis": "अन्मोल"
+          },
+          {
+            "operation": "substitution",
+            "reference": "दुनिया",
+            "hypothesis": "दुन्या"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "सब"
+          },
+          {
+            "operation": "substitution",
+            "reference": "सबकी",
+            "hypothesis": "की"
+          },
+          {
+            "operation": "substitution",
+            "reference": "ज़िम्मेदारी",
+            "hypothesis": "जिम्मदारी"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "आई"
+          },
+          {
+            "operation": "substitution",
+            "reference": "आइए",
+            "hypothesis": "ये"
+          },
+          {
+            "operation": "substitution",
+            "reference": "प्रकृति",
+            "hypothesis": "प्रक्रती"
+          },
+          {
+            "operation": "substitution",
+            "reference": "समझें",
+            "hypothesis": "समजें"
+          },
+          {
+            "operation": "substitution",
+            "reference": "विविधता",
+            "hypothesis": "विविद्टा"
+          },
+          {
+            "operation": "deletion",
+            "reference": "वाली",
+            "hypothesis": ""
+          },
+          {
+            "operation": "substitution",
+            "reference": "पीढ़ियों",
+            "hypothesis": "बाली"
+          },
+          {
+            "operation": "substitution",
+            "reference": "के",
+            "hypothesis": "पीडियो"
+          },
+          {
+            "operation": "substitution",
+            "reference": "लिए",
+            "hypothesis": "किलिय"
+          },
+          {
+            "operation": "substitution",
+            "reference": "सँजोकर",
+            "hypothesis": "संजोकर"
+          },
+          {
+            "operation": "substitution",
+            "reference": "रखें",
+            "hypothesis": "रक्फें"
+          }
+        ]
+      }
+    },
+    {
+      "reason": "Whisper reached its token budget in a five-point-two-second Hindi window despite the six-second-window retry. The transcript may be truncated, so WER is excluded.",
+      "asr_model": "OpenAI Whisper small multilingual, full-precision ONNX conversion",
+      "runtime_version": "2.0.3",
+      "candidate": {
+        "file": "piper_male.wav",
+        "audio_sha256": "a2e22fedfabc59fb66bd1625de72d67c53eb254d118ec4b64284d0cdd67cf65f",
+        "reference": "नमस्कार! आपका स्वागत है। आज हम अमेज़न के वर्षावनों की एक छोटी सी यात्रा पर चलेंगे। सुबह की पहली किरण पेड़ों की पत्तियों पर पड़ती है, तो पूरा जंगल जैसे जाग उठता है। कहीं पक्षी चहचहा रहे हैं, तो कहीं नदी का पानी धीरे-धीरे बह रहा है। क्या आपने कभी सोचा है कि एक जंगल हमारी ज़िंदगी से कितना गहरा जुड़ा होता है? पेड़ पानी के चक्र में मदद करते हैं, अनेक जीवों को घर देते हैं और वातावरण में कार्बन का संतुलन बनाए रखने में भूमिका निभाते हैं। इस अनमोल दुनिया की रक्षा करना हम सबकी ज़िम्मेदारी है। आइए, प्रकृति को समझें, उसकी विविधता का सम्मान करें और आने वाली पीढ़ियों के लिए उसे सँजोकर रखें।",
+        "hypothesis": "नमस्कार आपका स्वागत है आज हम अमिजन के वर्शावनु की एक चोटी सी यात्रा पर चलीने सुबहा की पहली किरन पेडों की पत्तियों पर परती है, तो पुरा जंदल जैसे जाग उट्ता है. कही पुश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वा पक्षी चट्चा रही हैं, तो कही नदी का पाने दिरे दिरे बहरा है, क्या आपने कभी सुचा है? यह जंदल हमारी जिन्दिए से कितना गेरा जुडा हुता है पेर पानी के चकर में मदद करते हैं अनीक जीवोंको गर देते हैं और वातावरन में कारबन का संतुलन बनाय रकने में भूमिका निबाते हैं. इस अन्मोल दुन्या की रक्षा करना हम सब की जिम्मदारी है. आए ए, प्रक्रती को समझें. उसकी विविद्ता का सम्मान करे और आने वाली पीडियो किलिय उसे संजोकर रख हैं",
+        "sample_rate": 22050,
+        "duration_seconds": 36.10934240362812,
+        "decode_seconds": 58.67209206700001,
+        "asr_real_time_factor": 1.6248452107259885,
+        "audio_coverage_seconds": 36.10934240362812,
+        "hypothesis_script_counts": {
+          "devanagari_codepoints": 485,
+          "arabic_codepoints": 0
+        },
+        "script_matches_devanagari_reference": true,
+        "chunks": [
+          {
+            "start_seconds": 0.0,
+            "end_seconds": 5.849160997732426,
+            "decode_seconds": 7.528721195000003,
+            "reported_language": "hi",
+            "hypothesis": "नमस्कार आपका स्वागत है आज हम अमिजन के वर्शावनु की एक चोटी सी यात्रा पर चलीने"
+          },
+          {
+            "start_seconds": 5.849160997732426,
+            "end_seconds": 11.048616780045352,
+            "decode_seconds": 14.493226994999986,
+            "reported_language": "hi",
+            "hypothesis": "सुबहा की पहली किरन पेडों की पत्तियों पर परती है, तो पुरा जंदल जैसे जाग उट्ता है. कही पुश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वा"
+          },
+          {
+            "start_seconds": 11.048616780045352,
+            "end_seconds": 16.048163265306123,
+            "decode_seconds": 7.6644058360000145,
+            "reported_language": "hi",
+            "hypothesis": "पक्षी चट्चा रही हैं, तो कही नदी का पाने दिरे दिरे बहरा है, क्या आपने कभी सुचा है?"
+          },
+          {
+            "start_seconds": 16.048163265306123,
+            "end_seconds": 20.947755102040816,
+            "decode_seconds": 7.592094654999983,
+            "reported_language": "hi",
+            "hypothesis": "यह जंदल हमारी जिन्दिए से कितना गेरा जुडा हुता है पेर पानी के चकर में मदद करते हैं"
+          },
+          {
+            "start_seconds": 20.947755102040816,
+            "end_seconds": 26.59700680272109,
+            "decode_seconds": 7.771772010999996,
+            "reported_language": "hi",
+            "hypothesis": "अनीक जीवोंको गर देते हैं और वातावरन में कारबन का संतुलन बनाय रकने में भूमिका निबाते हैं."
+          },
+          {
+            "start_seconds": 26.59700680272109,
+            "end_seconds": 31.54657596371882,
+            "decode_seconds": 6.989998864,
+            "reported_language": "hi",
+            "hypothesis": "इस अन्मोल दुन्या की रक्षा करना हम सब की जिम्मदारी है. आए ए, प्रक्रती को समझें."
+          },
+          {
+            "start_seconds": 31.54657596371882,
+            "end_seconds": 36.10934240362812,
+            "decode_seconds": 6.343453232999991,
+            "reported_language": "hi",
+            "hypothesis": "उसकी विविद्ता का सम्मान करे और आने वाली पीडियो किलिय उसे संजोकर रख हैं"
+          }
+        ],
+        "asr_window_policy": "Contiguous windows of at most six seconds, with quiet cut points",
+        "reference_words": 118,
+        "hypothesis_words": 118,
+        "substitutions": 50,
+        "deletions": 3,
+        "insertions": 3,
+        "errors": 56,
+        "word_error_rate": 0.4745762711864407,
+        "operations": [
+          {
+            "operation": "substitution",
+            "reference": "अमेज़न",
+            "hypothesis": "अमिजन"
+          },
+          {
+            "operation": "substitution",
+            "reference": "वर्षावनों",
+            "hypothesis": "वर्शावनु"
+          },
+          {
+            "operation": "substitution",
+            "reference": "छोटी",
+            "hypothesis": "चोटी"
+          },
+          {
+            "operation": "substitution",
+            "reference": "चलेंगे",
+            "hypothesis": "चलीने"
+          },
+          {
+            "operation": "substitution",
+            "reference": "सुबह",
+            "hypothesis": "सुबहा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "किरण",
+            "hypothesis": "किरन"
+          },
+          {
+            "operation": "substitution",
+            "reference": "पेड़ों",
+            "hypothesis": "पेडों"
+          },
+          {
+            "operation": "substitution",
+            "reference": "पड़ती",
+            "hypothesis": "परती"
+          },
+          {
+            "operation": "substitution",
+            "reference": "पूरा",
+            "hypothesis": "पुरा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "जंगल",
+            "hypothesis": "जंदल"
+          },
+          {
+            "operation": "substitution",
+            "reference": "उठता",
+            "hypothesis": "उट्ता"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "कही"
+          },
+          {
+            "operation": "substitution",
+            "reference": "कहीं",
+            "hypothesis": "पुश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वाश्वा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "चहचहा",
+            "hypothesis": "चट्चा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "रहे",
+            "hypothesis": "रही"
+          },
+          {
+            "operation": "substitution",
+            "reference": "कहीं",
+            "hypothesis": "कही"
+          },
+          {
+            "operation": "deletion",
+            "reference": "पानी",
+            "hypothesis": ""
+          },
+          {
+            "operation": "substitution",
+            "reference": "धीरे",
+            "hypothesis": "पाने"
+          },
+          {
+            "operation": "substitution",
+            "reference": "धीरे",
+            "hypothesis": "दिरे"
+          },
+          {
+            "operation": "substitution",
+            "reference": "बह",
+            "hypothesis": "दिरे"
+          },
+          {
+            "operation": "substitution",
+            "reference": "रहा",
+            "hypothesis": "बहरा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "सोचा",
+            "hypothesis": "सुचा"
+          },
+          {
+            "operation": "deletion",
+            "reference": "कि",
+            "hypothesis": ""
+          },
+          {
+            "operation": "substitution",
+            "reference": "एक",
+            "hypothesis": "यह"
+          },
+          {
+            "operation": "substitution",
+            "reference": "जंगल",
+            "hypothesis": "जंदल"
+          },
+          {
+            "operation": "substitution",
+            "reference": "ज़िंदगी",
+            "hypothesis": "जिन्दिए"
+          },
+          {
+            "operation": "substitution",
+            "reference": "गहरा",
+            "hypothesis": "गेरा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "जुड़ा",
+            "hypothesis": "जुडा"
+          },
+          {
+            "operation": "substitution",
+            "reference": "होता",
+            "hypothesis": "हुता"
+          },
+          {
+            "operation": "substitution",
+            "reference": "पेड़",
+            "hypothesis": "पेर"
+          },
+          {
+            "operation": "substitution",
+            "reference": "चक्र",
+            "hypothesis": "चकर"
+          },
+          {
+            "operation": "deletion",
+            "reference": "अनेक",
+            "hypothesis": ""
+          },
+          {
+            "operation": "substitution",
+            "reference": "जीवों",
+            "hypothesis": "अनीक"
+          },
+          {
+            "operation": "substitution",
+            "reference": "को",
+            "hypothesis": "जीवोंको"
+          },
+          {
+            "operation": "substitution",
+            "reference": "घर",
+            "hypothesis": "गर"
+          },
+          {
+            "operation": "substitution",
+            "reference": "वातावरण",
+            "hypothesis": "वातावरन"
+          },
+          {
+            "operation": "substitution",
+            "reference": "कार्बन",
+            "hypothesis": "कारबन"
+          },
+          {
+            "operation": "substitution",
+            "reference": "बनाए",
+            "hypothesis": "बनाय"
+          },
+          {
+            "operation": "substitution",
+            "reference": "रखने",
+            "hypothesis": "रकने"
+          },
+          {
+            "operation": "substitution",
+            "reference": "निभाते",
+            "hypothesis": "निबाते"
+          },
+          {
+            "operation": "substitution",
+            "reference": "अनमोल",
+            "hypothesis": "अन्मोल"
+          },
+          {
+            "operation": "substitution",
+            "reference": "दुनिया",
+            "hypothesis": "दुन्या"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "सब"
+          },
+          {
+            "operation": "substitution",
+            "reference": "सबकी",
+            "hypothesis": "की"
+          },
+          {
+            "operation": "substitution",
+            "reference": "ज़िम्मेदारी",
+            "hypothesis": "जिम्मदारी"
+          },
+          {
+            "operation": "insertion",
+            "reference": "",
+            "hypothesis": "आए"
+          },
+          {
+            "operation": "substitution",
+            "reference": "आइए",
+            "hypothesis": "ए"
+          },
+          {
+            "operation": "substitution",
+            "reference": "प्रकृति",
+            "hypothesis": "प्रक्रती"
+          },
+          {
+            "operation": "substitution",
+            "reference": "विविधता",
+            "hypothesis": "विविद्ता"
+          },
+          {
+            "operation": "substitution",
+            "reference": "करें",
+            "hypothesis": "करे"
+          },
+          {
+            "operation": "substitution",
+            "reference": "पीढ़ियों",
+            "hypothesis": "पीडियो"
+          },
+          {
+            "operation": "substitution",
+            "reference": "के",
+            "hypothesis": "किलिय"
+          },
+          {
+            "operation": "substitution",
+            "reference": "लिए",
+            "hypothesis": "उसे"
+          },
+          {
+            "operation": "substitution",
+            "reference": "उसे",
+            "hypothesis": "संजोकर"
+          },
+          {
+            "operation": "substitution",
+            "reference": "सँजोकर",
+            "hypothesis": "रख"
+          },
+          {
+            "operation": "substitution",
+            "reference": "रखें",
+            "hypothesis": "हैं"
+          }
+        ]
+      }
+    }
+  ],
+  "audio_seconds_evaluated": 135.74552862811794,
+  "decode_seconds_total": 188.6188793379988,
+  "model_load_seconds_this_run": 2.578431554000005,
+  "wall_seconds_this_run": 61.273360049000004,
+  "cpu_seconds_this_run": 120.015631366,
+  "peak_process_ram_bytes_this_run": 1636184064,
+  "normalization": "Unicode NFC, lowercase, Unicode punctuation and symbols replaced with spaces, whitespace tokenization. Devanagari vowel signs, combining marks, letters and digits are preserved. Standard Levenshtein S/D/I word alignment, with substitution/deletion/insertion tie order.",
+  "segmentation": "Fresh decodes use contiguous windows of at most six seconds, with the lowest-energy 100ms cut point between four and six seconds and a 30-token-per-second budget. Previously successful cached transcripts retain their recorded window boundaries. The earlier male token-limit failure is preserved in diagnostic_attempts. Different window boundaries can affect ASR scores.",
+  "limitations": "This multilingual ASR model makes recognition mistakes. Hindi spelling variants, word boundaries, loanwords and phonetic spellings can increase WER despite intelligible speech. Cross-script hypotheses make direct Devanagari WER unsuitable for judging intelligibility. WER measures agreement with the written reference, not naturalness, accent authenticity, voice quality or a subjective listening score.",
+  "candidates": [
+    {
+      "file": "kokoro_female.wav",
+      "audio_sha256": "83d4ec47db435f6b1cca727d7339b2f6ace51142922efa23d28a66443cc29b07",
+      "reference": "नमस्कार! आपका स्वागत है। आज हम अमेज़न के वर्षावनों की एक छोटी सी यात्रा पर चलेंगे। सुबह की पहली किरण पेड़ों की पत्तियों पर पड़ती है, तो पूरा जंगल जैसे जाग उठता है। कहीं पक्षी चहचहा रहे हैं, तो कहीं नदी का पानी धीरे-धीरे बह रहा है। क्या आपने कभी सोचा है कि एक जंगल हमारी ज़िंदगी से कितना गहरा जुड़ा होता है? पेड़ पानी के चक्र में मदद करते हैं, अनेक जीवों को घर देते हैं और वातावरण में कार्बन का संतुलन बनाए रखने में भूमिका निभाते हैं। इस अनमोल दुनिया की रक्षा करना हम सबकी ज़िम्मेदारी है। आइए, प्रकृति को समझें, उसकी विविधता का सम्मान करें और आने वाली पीढ़ियों के लिए उसे सँजोकर रखें।",
+      "hypothesis": "नम्सकार आपका स्वागित है आज हम अमेजन के वर्शावनो की एक चोटी सी यात्रा पर चलेंगे सुभा की पहली किरन पेरो की पत्तियों पर परती है तो पुरा जंगल जैसे जाग उट्ता है कही पक्षी चहचा रहे है, तो कही नदी का पानी दिरे दिरे बहरा है. क्या आपने कभी सोचा है कि एक जंगल हमारी जिंदगी से कितना गहरा जुर आ होता है? पेर पानी के चक्रमे मदद करते हैं, अनेक जीवो को गर देते हैं, और वातावरन में कारबन का संतुलन बनाई रक्ने में भूमिका निबाते हैं. इस अन्मोल दून्या की रक्षा करना हम सब की जिम्मेदारी है. आए प्रक्रिति को समजे, उसकी विविद्टा का सम्मान करे और आनेवाली पीर्यों किलिए उसे संजोकर रखे.",
+      "sample_rate": 24000,
+      "duration_seconds": 45.25129166666667,
+      "decode_seconds": 62.708757006999804,
+      "asr_real_time_factor": 1.3857893266103778,
+      "audio_coverage_seconds": 45.25129166666667,
+      "hypothesis_script_counts": {
+        "devanagari_codepoints": 437,
+        "arabic_codepoints": 0
+      },
+      "script_matches_devanagari_reference": true,
+      "chunks": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 13.6,
+          "decode_seconds": 18.590066192999075,
+          "reported_language": "hi",
+          "hypothesis": "नम्सकार आपका स्वागित है आज हम अमेजन के वर्शावनो की एक चोटी सी यात्रा पर चलेंगे सुभा की पहली किरन पेरो की पत्तियों पर परती है तो पुरा जंगल जैसे जाग उट्ता है"
+        },
+        {
+          "start_seconds": 13.6,
+          "end_seconds": 24.25,
+          "decode_seconds": 14.433270757999708,
+          "reported_language": "hi",
+          "hypothesis": "कही पक्षी चहचा रहे है, तो कही नदी का पानी दिरे दिरे बहरा है. क्या आपने कभी सोचा है कि एक जंगल हमारी जिंदगी से कितना गहरा जुर आ होता है?"
+        },
+        {
+          "start_seconds": 24.25,
+          "end_seconds": 37.9,
+          "decode_seconds": 19.536674745999335,
+          "reported_language": "hi",
+          "hypothesis": "पेर पानी के चक्रमे मदद करते हैं, अनेक जीवो को गर देते हैं, और वातावरन में कारबन का संतुलन बनाई रक्ने में भूमिका निबाते हैं. इस अन्मोल दून्या की रक्षा करना हम सब की जिम्मेदारी है."
+        },
+        {
+          "start_seconds": 37.9,
+          "end_seconds": 45.25129166666667,
+          "decode_seconds": 9.79407674200047,
+          "reported_language": "hi",
+          "hypothesis": "आए प्रक्रिति को समजे, उसकी विविद्टा का सम्मान करे और आनेवाली पीर्यों किलिए उसे संजोकर रखे."
+        }
+      ],
+      "reference_words": 118,
+      "hypothesis_words": 116,
+      "substitutions": 43,
+      "deletions": 4,
+      "insertions": 2,
+      "errors": 49,
+      "word_error_rate": 0.4152542372881356,
+      "operations": [
+        {
+          "operation": "substitution",
+          "reference": "नमस्कार",
+          "hypothesis": "नम्सकार"
+        },
+        {
+          "operation": "substitution",
+          "reference": "स्वागत",
+          "hypothesis": "स्वागित"
+        },
+        {
+          "operation": "substitution",
+          "reference": "अमेज़न",
+          "hypothesis": "अमेजन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "वर्षावनों",
+          "hypothesis": "वर्शावनो"
+        },
+        {
+          "operation": "substitution",
+          "reference": "छोटी",
+          "hypothesis": "चोटी"
+        },
+        {
+          "operation": "substitution",
+          "reference": "सुबह",
+          "hypothesis": "सुभा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "किरण",
+          "hypothesis": "किरन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पेड़ों",
+          "hypothesis": "पेरो"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पड़ती",
+          "hypothesis": "परती"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पूरा",
+          "hypothesis": "पुरा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "उठता",
+          "hypothesis": "उट्ता"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कहीं",
+          "hypothesis": "कही"
+        },
+        {
+          "operation": "substitution",
+          "reference": "चहचहा",
+          "hypothesis": "चहचा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "हैं",
+          "hypothesis": "है"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कहीं",
+          "hypothesis": "कही"
+        },
+        {
+          "operation": "deletion",
+          "reference": "धीरे",
+          "hypothesis": ""
+        },
+        {
+          "operation": "substitution",
+          "reference": "धीरे",
+          "hypothesis": "दिरे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "बह",
+          "hypothesis": "दिरे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "रहा",
+          "hypothesis": "बहरा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "ज़िंदगी",
+          "hypothesis": "जिंदगी"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "जुर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "जुड़ा",
+          "hypothesis": "आ"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पेड़",
+          "hypothesis": "पेर"
+        },
+        {
+          "operation": "deletion",
+          "reference": "चक्र",
+          "hypothesis": ""
+        },
+        {
+          "operation": "substitution",
+          "reference": "में",
+          "hypothesis": "चक्रमे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "जीवों",
+          "hypothesis": "जीवो"
+        },
+        {
+          "operation": "substitution",
+          "reference": "घर",
+          "hypothesis": "गर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "वातावरण",
+          "hypothesis": "वातावरन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कार्बन",
+          "hypothesis": "कारबन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "बनाए",
+          "hypothesis": "बनाई"
+        },
+        {
+          "operation": "substitution",
+          "reference": "रखने",
+          "hypothesis": "रक्ने"
+        },
+        {
+          "operation": "substitution",
+          "reference": "निभाते",
+          "hypothesis": "निबाते"
+        },
+        {
+          "operation": "substitution",
+          "reference": "अनमोल",
+          "hypothesis": "अन्मोल"
+        },
+        {
+          "operation": "substitution",
+          "reference": "दुनिया",
+          "hypothesis": "दून्या"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "सब"
+        },
+        {
+          "operation": "substitution",
+          "reference": "सबकी",
+          "hypothesis": "की"
+        },
+        {
+          "operation": "substitution",
+          "reference": "ज़िम्मेदारी",
+          "hypothesis": "जिम्मेदारी"
+        },
+        {
+          "operation": "substitution",
+          "reference": "आइए",
+          "hypothesis": "आए"
+        },
+        {
+          "operation": "substitution",
+          "reference": "प्रकृति",
+          "hypothesis": "प्रक्रिति"
+        },
+        {
+          "operation": "substitution",
+          "reference": "समझें",
+          "hypothesis": "समजे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "विविधता",
+          "hypothesis": "विविद्टा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "करें",
+          "hypothesis": "करे"
+        },
+        {
+          "operation": "deletion",
+          "reference": "आने",
+          "hypothesis": ""
+        },
+        {
+          "operation": "deletion",
+          "reference": "वाली",
+          "hypothesis": ""
+        },
+        {
+          "operation": "substitution",
+          "reference": "पीढ़ियों",
+          "hypothesis": "आनेवाली"
+        },
+        {
+          "operation": "substitution",
+          "reference": "के",
+          "hypothesis": "पीर्यों"
+        },
+        {
+          "operation": "substitution",
+          "reference": "लिए",
+          "hypothesis": "किलिए"
+        },
+        {
+          "operation": "substitution",
+          "reference": "सँजोकर",
+          "hypothesis": "संजोकर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "रखें",
+          "hypothesis": "रखे"
+        }
+      ]
+    },
+    {
+      "file": "kokoro_male.wav",
+      "audio_sha256": "cf957f2b73a119a34bda7cfe133c437e33f9d1e7f20ae6f60f7a89e6afb8b684",
+      "reference": "नमस्कार! आपका स्वागत है। आज हम अमेज़न के वर्षावनों की एक छोटी सी यात्रा पर चलेंगे। सुबह की पहली किरण पेड़ों की पत्तियों पर पड़ती है, तो पूरा जंगल जैसे जाग उठता है। कहीं पक्षी चहचहा रहे हैं, तो कहीं नदी का पानी धीरे-धीरे बह रहा है। क्या आपने कभी सोचा है कि एक जंगल हमारी ज़िंदगी से कितना गहरा जुड़ा होता है? पेड़ पानी के चक्र में मदद करते हैं, अनेक जीवों को घर देते हैं और वातावरण में कार्बन का संतुलन बनाए रखने में भूमिका निभाते हैं। इस अनमोल दुनिया की रक्षा करना हम सबकी ज़िम्मेदारी है। आइए, प्रकृति को समझें, उसकी विविधता का सम्मान करें और आने वाली पीढ़ियों के लिए उसे सँजोकर रखें।",
+      "hypothesis": "नम्सकार आपका स्वागत है आज हम आमेजन के वर्शावनो की एक छोटी सी यात्रा पर चलेंगे सुभा की पहली किरन पेरों की पत्तियों पर परती है तो पुरा जंगल जैसे जाग उट्टा है कही पक्षी चहचा रहे हैं, तो कही नदी का पानी दिरे दिरे बहरा है. क्या आपने कभी सोचा है कि एक जंगल हमारी जिंदगी से किना गेरा जुडा होता है. पेर पानी के चक्र में मदद करते हैं, अनेक जीवो को गर देते हैं, और वातावरन में कारबन का संतुलन बनाए रखने में भूमिका निबाते हैं. इस अन्मोल दून्या की रक्षा करना हम सब की जिम्मेदारी है. आए प्रक्रिति को समजें उसकी विविद्दा का सम्मान करें और आने वाली पीर हिव के लिए उसे संजोकर रखें.",
+      "sample_rate": 24000,
+      "duration_seconds": 45.56516666666667,
+      "decode_seconds": 62.04236999600107,
+      "asr_real_time_factor": 1.36161841456378,
+      "audio_coverage_seconds": 45.56516666666667,
+      "hypothesis_script_counts": {
+        "devanagari_codepoints": 439,
+        "arabic_codepoints": 0
+      },
+      "script_matches_devanagari_reference": true,
+      "chunks": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 13.55,
+          "decode_seconds": 17.458322181999392,
+          "reported_language": "hi",
+          "hypothesis": "नम्सकार आपका स्वागत है आज हम आमेजन के वर्शावनो की एक छोटी सी यात्रा पर चलेंगे सुभा की पहली किरन पेरों की पत्तियों पर परती है तो पुरा जंगल जैसे जाग उट्टा है"
+        },
+        {
+          "start_seconds": 13.55,
+          "end_seconds": 24.65,
+          "decode_seconds": 14.16674366299776,
+          "reported_language": "hi",
+          "hypothesis": "कही पक्षी चहचा रहे हैं, तो कही नदी का पानी दिरे दिरे बहरा है. क्या आपने कभी सोचा है कि एक जंगल हमारी जिंदगी से किना गेरा जुडा होता है."
+        },
+        {
+          "start_seconds": 24.65,
+          "end_seconds": 38.3,
+          "decode_seconds": 20.273133520000556,
+          "reported_language": "hi",
+          "hypothesis": "पेर पानी के चक्र में मदद करते हैं, अनेक जीवो को गर देते हैं, और वातावरन में कारबन का संतुलन बनाए रखने में भूमिका निबाते हैं. इस अन्मोल दून्या की रक्षा करना हम सब की जिम्मेदारी है."
+        },
+        {
+          "start_seconds": 38.3,
+          "end_seconds": 45.56516666666667,
+          "decode_seconds": 9.756702328999381,
+          "reported_language": "hi",
+          "hypothesis": "आए प्रक्रिति को समजें उसकी विविद्दा का सम्मान करें और आने वाली पीर हिव के लिए उसे संजोकर रखें."
+        }
+      ],
+      "reference_words": 118,
+      "hypothesis_words": 119,
+      "substitutions": 35,
+      "deletions": 1,
+      "insertions": 2,
+      "errors": 38,
+      "word_error_rate": 0.3220338983050847,
+      "operations": [
+        {
+          "operation": "substitution",
+          "reference": "नमस्कार",
+          "hypothesis": "नम्सकार"
+        },
+        {
+          "operation": "substitution",
+          "reference": "अमेज़न",
+          "hypothesis": "आमेजन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "वर्षावनों",
+          "hypothesis": "वर्शावनो"
+        },
+        {
+          "operation": "substitution",
+          "reference": "सुबह",
+          "hypothesis": "सुभा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "किरण",
+          "hypothesis": "किरन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पेड़ों",
+          "hypothesis": "पेरों"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पड़ती",
+          "hypothesis": "परती"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पूरा",
+          "hypothesis": "पुरा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "उठता",
+          "hypothesis": "उट्टा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कहीं",
+          "hypothesis": "कही"
+        },
+        {
+          "operation": "substitution",
+          "reference": "चहचहा",
+          "hypothesis": "चहचा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कहीं",
+          "hypothesis": "कही"
+        },
+        {
+          "operation": "deletion",
+          "reference": "धीरे",
+          "hypothesis": ""
+        },
+        {
+          "operation": "substitution",
+          "reference": "धीरे",
+          "hypothesis": "दिरे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "बह",
+          "hypothesis": "दिरे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "रहा",
+          "hypothesis": "बहरा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "ज़िंदगी",
+          "hypothesis": "जिंदगी"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कितना",
+          "hypothesis": "किना"
+        },
+        {
+          "operation": "substitution",
+          "reference": "गहरा",
+          "hypothesis": "गेरा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "जुड़ा",
+          "hypothesis": "जुडा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पेड़",
+          "hypothesis": "पेर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "जीवों",
+          "hypothesis": "जीवो"
+        },
+        {
+          "operation": "substitution",
+          "reference": "घर",
+          "hypothesis": "गर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "वातावरण",
+          "hypothesis": "वातावरन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कार्बन",
+          "hypothesis": "कारबन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "निभाते",
+          "hypothesis": "निबाते"
+        },
+        {
+          "operation": "substitution",
+          "reference": "अनमोल",
+          "hypothesis": "अन्मोल"
+        },
+        {
+          "operation": "substitution",
+          "reference": "दुनिया",
+          "hypothesis": "दून्या"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "सब"
+        },
+        {
+          "operation": "substitution",
+          "reference": "सबकी",
+          "hypothesis": "की"
+        },
+        {
+          "operation": "substitution",
+          "reference": "ज़िम्मेदारी",
+          "hypothesis": "जिम्मेदारी"
+        },
+        {
+          "operation": "substitution",
+          "reference": "आइए",
+          "hypothesis": "आए"
+        },
+        {
+          "operation": "substitution",
+          "reference": "प्रकृति",
+          "hypothesis": "प्रक्रिति"
+        },
+        {
+          "operation": "substitution",
+          "reference": "समझें",
+          "hypothesis": "समजें"
+        },
+        {
+          "operation": "substitution",
+          "reference": "विविधता",
+          "hypothesis": "विविद्दा"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "पीर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पीढ़ियों",
+          "hypothesis": "हिव"
+        },
+        {
+          "operation": "substitution",
+          "reference": "सँजोकर",
+          "hypothesis": "संजोकर"
+        }
+      ]
+    },
+    {
+      "file": "piper_female.wav",
+      "audio_sha256": "56da8b619f724833f83241b27d55d372b1ef6e0b63bc16fd264c1aafddba662b",
+      "reference": "नमस्कार! आपका स्वागत है। आज हम अमेज़न के वर्षावनों की एक छोटी सी यात्रा पर चलेंगे। सुबह की पहली किरण पेड़ों की पत्तियों पर पड़ती है, तो पूरा जंगल जैसे जाग उठता है। कहीं पक्षी चहचहा रहे हैं, तो कहीं नदी का पानी धीरे-धीरे बह रहा है। क्या आपने कभी सोचा है कि एक जंगल हमारी ज़िंदगी से कितना गहरा जुड़ा होता है? पेड़ पानी के चक्र में मदद करते हैं, अनेक जीवों को घर देते हैं और वातावरण में कार्बन का संतुलन बनाए रखने में भूमिका निभाते हैं। इस अनमोल दुनिया की रक्षा करना हम सबकी ज़िम्मेदारी है। आइए, प्रकृति को समझें, उसकी विविधता का सम्मान करें और आने वाली पीढ़ियों के लिए उसे सँजोकर रखें।",
+      "hypothesis": "नमस्तार, आपका स्वागत है, आज हम आमेजन के वर्शावनों की एक चोटी सी गयात्रा पर चलिंगे. सुबह की पहली किरन पेडों की पत्तियो पर परती है, तो पुरा जंगर जैसे जाग उठता है. कही पक्षी चहचा रहे है, तो कही नदी का पानी दीरे दीरे भहे रहा है. क्या आपने कभी सुचा है कि एक जंगल हमारी जिंदगी से कितना गेहरा जोडा होता है. पेर पानी के चक्र में मदद करते हैं, अने जीवों को गर देते हैं, और वातावरन में करबन का संतुलन बनाई रखने में भूमे का निबाते हैं. इस अन्मोल दून्या की रक्षा करना हम सब की जिम्मदारी है. आई ये प्रक्रुती को समजे उसकी विविद्द्दा का सम्मान्तरे और आने बाली पीटीों के लिए उसे संजो कर रखगे.",
+      "sample_rate": 22050,
+      "duration_seconds": 44.92907029478458,
+      "decode_seconds": 63.86775233499793,
+      "asr_real_time_factor": 1.421524013649839,
+      "audio_coverage_seconds": 44.92907029478458,
+      "hypothesis_script_counts": {
+        "devanagari_codepoints": 443,
+        "arabic_codepoints": 0
+      },
+      "script_matches_devanagari_reference": true,
+      "chunks": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 13.148571428571428,
+          "decode_seconds": 18.29772704000061,
+          "reported_language": "hi",
+          "hypothesis": "नमस्तार, आपका स्वागत है, आज हम आमेजन के वर्शावनों की एक चोटी सी गयात्रा पर चलिंगे. सुबह की पहली किरन पेडों की पत्तियो पर परती है, तो पुरा जंगर जैसे जाग उठता है."
+        },
+        {
+          "start_seconds": 13.148571428571428,
+          "end_seconds": 23.548390022675736,
+          "decode_seconds": 14.209621981000964,
+          "reported_language": "hi",
+          "hypothesis": "कही पक्षी चहचा रहे है, तो कही नदी का पानी दीरे दीरे भहे रहा है. क्या आपने कभी सुचा है कि एक जंगल हमारी जिंदगी से कितना गेहरा जोडा होता है."
+        },
+        {
+          "start_seconds": 23.548390022675736,
+          "end_seconds": 37.396643990929704,
+          "decode_seconds": 20.180181959000038,
+          "reported_language": "hi",
+          "hypothesis": "पेर पानी के चक्र में मदद करते हैं, अने जीवों को गर देते हैं, और वातावरन में करबन का संतुलन बनाई रखने में भूमे का निबाते हैं. इस अन्मोल दून्या की रक्षा करना हम सब की जिम्मदारी है."
+        },
+        {
+          "start_seconds": 37.396643990929704,
+          "end_seconds": 44.92907029478458,
+          "decode_seconds": 10.83255004899911,
+          "reported_language": "hi",
+          "hypothesis": "आई ये प्रक्रुती को समजे उसकी विविद्द्दा का सम्मान्तरे और आने बाली पीटीों के लिए उसे संजो कर रखगे."
+        }
+      ],
+      "reference_words": 118,
+      "hypothesis_words": 121,
+      "substitutions": 44,
+      "deletions": 1,
+      "insertions": 4,
+      "errors": 49,
+      "word_error_rate": 0.4152542372881356,
+      "operations": [
+        {
+          "operation": "substitution",
+          "reference": "नमस्कार",
+          "hypothesis": "नमस्तार"
+        },
+        {
+          "operation": "substitution",
+          "reference": "अमेज़न",
+          "hypothesis": "आमेजन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "वर्षावनों",
+          "hypothesis": "वर्शावनों"
+        },
+        {
+          "operation": "substitution",
+          "reference": "छोटी",
+          "hypothesis": "चोटी"
+        },
+        {
+          "operation": "substitution",
+          "reference": "यात्रा",
+          "hypothesis": "गयात्रा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "चलेंगे",
+          "hypothesis": "चलिंगे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "किरण",
+          "hypothesis": "किरन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पेड़ों",
+          "hypothesis": "पेडों"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पत्तियों",
+          "hypothesis": "पत्तियो"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पड़ती",
+          "hypothesis": "परती"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पूरा",
+          "hypothesis": "पुरा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "जंगल",
+          "hypothesis": "जंगर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कहीं",
+          "hypothesis": "कही"
+        },
+        {
+          "operation": "substitution",
+          "reference": "चहचहा",
+          "hypothesis": "चहचा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "हैं",
+          "hypothesis": "है"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कहीं",
+          "hypothesis": "कही"
+        },
+        {
+          "operation": "substitution",
+          "reference": "धीरे",
+          "hypothesis": "दीरे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "धीरे",
+          "hypothesis": "दीरे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "बह",
+          "hypothesis": "भहे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "सोचा",
+          "hypothesis": "सुचा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "ज़िंदगी",
+          "hypothesis": "जिंदगी"
+        },
+        {
+          "operation": "substitution",
+          "reference": "गहरा",
+          "hypothesis": "गेहरा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "जुड़ा",
+          "hypothesis": "जोडा"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पेड़",
+          "hypothesis": "पेर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "अनेक",
+          "hypothesis": "अने"
+        },
+        {
+          "operation": "substitution",
+          "reference": "घर",
+          "hypothesis": "गर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "वातावरण",
+          "hypothesis": "वातावरन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "कार्बन",
+          "hypothesis": "करबन"
+        },
+        {
+          "operation": "substitution",
+          "reference": "बनाए",
+          "hypothesis": "बनाई"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "भूमे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "भूमिका",
+          "hypothesis": "का"
+        },
+        {
+          "operation": "substitution",
+          "reference": "निभाते",
+          "hypothesis": "निबाते"
+        },
+        {
+          "operation": "substitution",
+          "reference": "अनमोल",
+          "hypothesis": "अन्मोल"
+        },
+        {
+          "operation": "substitution",
+          "reference": "दुनिया",
+          "hypothesis": "दून्या"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "सब"
+        },
+        {
+          "operation": "substitution",
+          "reference": "सबकी",
+          "hypothesis": "की"
+        },
+        {
+          "operation": "substitution",
+          "reference": "ज़िम्मेदारी",
+          "hypothesis": "जिम्मदारी"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "आई"
+        },
+        {
+          "operation": "substitution",
+          "reference": "आइए",
+          "hypothesis": "ये"
+        },
+        {
+          "operation": "substitution",
+          "reference": "प्रकृति",
+          "hypothesis": "प्रक्रुती"
+        },
+        {
+          "operation": "substitution",
+          "reference": "समझें",
+          "hypothesis": "समजे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "विविधता",
+          "hypothesis": "विविद्द्दा"
+        },
+        {
+          "operation": "deletion",
+          "reference": "सम्मान",
+          "hypothesis": ""
+        },
+        {
+          "operation": "substitution",
+          "reference": "करें",
+          "hypothesis": "सम्मान्तरे"
+        },
+        {
+          "operation": "substitution",
+          "reference": "वाली",
+          "hypothesis": "बाली"
+        },
+        {
+          "operation": "substitution",
+          "reference": "पीढ़ियों",
+          "hypothesis": "पीटीों"
+        },
+        {
+          "operation": "insertion",
+          "reference": "",
+          "hypothesis": "संजो"
+        },
+        {
+          "operation": "substitution",
+          "reference": "सँजोकर",
+          "hypothesis": "कर"
+        },
+        {
+          "operation": "substitution",
+          "reference": "रखें",
+          "hypothesis": "रखगे"
+        }
+      ]
+    }
+  ],
+  "unassessed_candidates": [
+    {
+      "file": "piper_male.wav",
+      "audio_sha256": "a2e22fedfabc59fb66bd1625de72d67c53eb254d118ec4b64284d0cdd67cf65f",
+      "reference": "नमस्कार! आपका स्वागत है। आज हम अमेज़न के वर्षावनों की एक छोटी सी यात्रा पर चलेंगे। सुबह की पहली किरण पेड़ों की पत्तियों पर पड़ती है, तो पूरा जंगल जैसे जाग उठता है। कहीं पक्षी चहचहा रहे हैं, तो कहीं नदी का पानी धीरे-धीरे बह रहा है। क्या आपने कभी सोचा है कि एक जंगल हमारी ज़िंदगी से कितना गहरा जुड़ा होता है? पेड़ पानी के चक्र में मदद करते हैं, अनेक जीवों को घर देते हैं और वातावरण में कार्बन का संतुलन बनाए रखने में भूमिका निभाते हैं। इस अनमोल दुनिया की रक्षा करना हम सबकी ज़िम्मेदारी है। आइए, प्रकृति को समझें, उसकी विविधता का सम्मान करें और आने वाली पीढ़ियों के लिए उसे सँजोकर रखें।",
+      "duration_seconds": 36.10934240362812,
+      "reason": "Whisper reached its token budget in a five-point-two-second Hindi window despite the six-second-window retry. The transcript may be truncated, so WER is excluded."
+    }
+  ],
+  "attempted_candidate_count": 4,
+  "completion_note": "Three valid Hindi ASR comparisons are available. Piper male is unassessed because the local Whisper decoder reached its token budget during both long-window and short-window attempts. All four generated speech files remain available."
+}

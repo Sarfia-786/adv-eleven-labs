@@ -1,0 +1,18 @@
+[
+  {
+    "model": "priyamvada",
+    "voice": "female",
+    "engine": "sherpa-onnx",
+    "sample_rate": 22050,
+    "audio_seconds": 44.92907029478458,
+    "inference_seconds_including_load": 5.127563182999438
+  },
+  {
+    "model": "pratham",
+    "voice": "male",
+    "engine": "sherpa-onnx",
+    "sample_rate": 22050,
+    "audio_seconds": 36.10934240362812,
+    "inference_seconds_including_load": 4.067122000997188
+  }
+]

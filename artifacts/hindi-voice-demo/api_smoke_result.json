@@ -1,0 +1,10 @@
+{
+  "request_model": "sherpa-onnx",
+  "preset": "hf_alpha",
+  "language": "Hindi",
+  "http_status": 200,
+  "sample_rate": 24000,
+  "duration_seconds": 8.668791666666667,
+  "entry_point": "POST /v1/audio/speech",
+  "authentication": "Unchanged repository defaults in a fresh local test instance"
+}

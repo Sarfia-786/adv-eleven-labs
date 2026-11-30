@@ -1,0 +1,99 @@
+{
+  "source": "official Sherpa-ONNX release exports",
+  "models": {
+    "kokoro": {
+      "directory": "kokoro-multi-lang-v1_0",
+      "graph": "model.onnx",
+      "identity": "hexgrad/Kokoro-82M v1.0",
+      "sample_rate": 24000,
+      "license": "Apache-2.0 for model; bundled eSpeak component has separate GPL terms",
+      "parameters": 82000000,
+      "files": {
+        "model.onnx": {
+          "sha256": "b40f62b166ac8164b0627ef48a0b358eda0985e272fb03ef5252e7206305da11",
+          "file_bytes": 325560556
+        },
+        "voices.bin": {
+          "sha256": "1c5a5b983d3d50d8586d437a51f3faa2da7919ce76a013c081e65671a3447c29",
+          "file_bytes": 28200960
+        },
+        "tokens.txt": {
+          "sha256": "6ebb6bb288f20f3ae8d004d3c2ca27697da27c037d75e81a60e2a6a663f95425",
+          "file_bytes": 687
+        },
+        "LICENSE": {
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "file_bytes": 11358
+        },
+        "README.md": {
+          "sha256": "87359cd32dfdff6dfeb16633b5a116aee3b9ac69dec3302378270a2cab9885b1",
+          "file_bytes": 730
+        }
+      },
+      "revision": "Exact exported graph and voice table pinned by SHA256",
+      "upstream_huggingface_revision": "not recorded for this release export",
+      "archive_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2",
+      "archive_sha256": "60703707bc05ccd48d60e1eb723f38b07d6e474795a0b6a588d7220400e0f7a4"
+    },
+    "piper_female": {
+      "directory": "vits-piper-hi_IN-priyamvada-medium",
+      "graph": "hi_IN-priyamvada-medium.onnx",
+      "identity": "Piper hi_IN/priyamvada/medium",
+      "sample_rate": 22050,
+      "license": "Dataset card specifies CC-BY-NC-SA-4.0; noncommercial evaluation",
+      "parameters": null,
+      "files": {
+        "hi_IN-priyamvada-medium.onnx": {
+          "sha256": "8871f3e07adb6ca490f8dbcd3956a8647c53c35b5d0a1c2a8d097b3bf721a31b",
+          "file_bytes": 63145178
+        },
+        "tokens.txt": {
+          "sha256": "ef3a7e4a8d1af0c9d4dc45aaae1a6242ebe24a7ed6f3d025a49eb29682784c6d",
+          "file_bytes": 940
+        },
+        "MODEL_CARD": {
+          "sha256": "8ce0324466010a59127fe8cab16416befcca136abf4b57ebd8ad5a2033c2021e",
+          "file_bytes": 307
+        },
+        "hi_IN-priyamvada-medium.onnx.json": {
+          "sha256": "5efc0ccf7529f3528996d46e0fac1f969f681d44a8e55bfa6236ff8841b5d52d",
+          "file_bytes": 4973
+        }
+      },
+      "revision": "Exact exported graph and voice table pinned by SHA256",
+      "upstream_huggingface_revision": "not recorded for this release export",
+      "archive_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-hi_IN-priyamvada-medium.tar.bz2",
+      "archive_sha256": "399d91cc97eb288725633261f26b715f9a971e3bf7ec4fa1d7910cd0080d37eb"
+    },
+    "piper_male": {
+      "directory": "vits-piper-hi_IN-pratham-medium",
+      "graph": "hi_IN-pratham-medium.onnx",
+      "identity": "Piper hi_IN/pratham/medium",
+      "sample_rate": 22050,
+      "license": "Dataset card specifies CC-BY-NC-SA-4.0; noncommercial evaluation",
+      "parameters": null,
+      "files": {
+        "hi_IN-pratham-medium.onnx": {
+          "sha256": "1d77908e8ab724c813c5cefaa48feadc9f2670ec5d145f83bade981c428740a0",
+          "file_bytes": 63145178
+        },
+        "tokens.txt": {
+          "sha256": "ef3a7e4a8d1af0c9d4dc45aaae1a6242ebe24a7ed6f3d025a49eb29682784c6d",
+          "file_bytes": 940
+        },
+        "MODEL_CARD": {
+          "sha256": "89cf491ea99e69b27c94599cecea3f0fc6aeacb30f4ccdb12897f659868df29e",
+          "file_bytes": 304
+        },
+        "hi_IN-pratham-medium.onnx.json": {
+          "sha256": "b68edd2cd7950dd436314013b7cd12e9699e5a3f6fe5af5af94294cf6aa7b9fd",
+          "file_bytes": 4970
+        }
+      },
+      "revision": "Exact exported graph and voice table pinned by SHA256",
+      "upstream_huggingface_revision": "not recorded for this release export",
+      "archive_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-hi_IN-pratham-medium.tar.bz2",
+      "archive_sha256": "2084d321e1d2752f2b64ed3012ba27751df01a80da46f52920098cdcb7e35648"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "model": "hexgrad/Kokoro-82M v1.0 ONNX",
+    "voice": "female",
+    "speaker_id": 31,
+    "engine": "sherpa-onnx",
+    "sample_rate": 24000,
+    "audio_seconds": 45.25129166666667,
+    "inference_seconds_including_first_load": 39.283600879000005
+  },
+  {
+    "model": "hexgrad/Kokoro-82M v1.0 ONNX",
+    "voice": "male",
+    "speaker_id": 33,
+    "engine": "sherpa-onnx",
+    "sample_rate": 24000,
+    "audio_seconds": 45.56516666666667,
+    "inference_seconds_including_first_load": 38.84586626499731
+  }
+]

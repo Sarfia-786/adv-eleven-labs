@@ -6,6 +6,8 @@ behind one API, with pre-built wheels for Linux, Windows, and macOS (x86 and
 ARM). You bring the model: point VoiceStudio at any downloaded sherpa-onnx
 TTS model directory.
 
+VoiceStudio's adapter loads VITS/Piper models and Kokoro v1.0 ONNX archives.
+
 ## When to pick it
 
 - You want a specific community model (e.g. a Piper or VITS voice for your
@@ -62,6 +64,46 @@ export OMNIVOICE_SHERPA_MODEL="$PWD/vits-piper-en_US-lessac-medium"
 Any other Piper voice is set up identically; just swap in its archive name and
 the folder it unpacks to.
 
+### Hindi voices with Kokoro
+
+The adapter also loads Kokoro v1.0 archives containing `voices.bin`. Kokoro's
+82M-parameter model is published on Hugging Face as `hexgrad/Kokoro-82M`.
+The official Sherpa distribution provides its ONNX export for local CPU inference.
+
+```bash
+curl -fLO https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2
+tar xjf kokoro-multi-lang-v1_0.tar.bz2
+export OMNIVOICE_SHERPA_MODEL="$PWD/kokoro-multi-lang-v1_0"
+export OMNIVOICE_TTS_BACKEND=sherpa-onnx
+```
+
+Keep the archive's folder name to expose its known Hindi presets in the existing
+preset selector. Select **Hindi** and choose `hf_alpha` or `hf_beta` for a female
+voice, or `hm_omega` or `hm_psi` for a male voice. Their numeric speaker IDs are
+31, 32, 33, and 34 respectively. Custom or renamed exports can use numeric IDs.
+The model needs `model.onnx`, `voices.bin`, `tokens.txt`, and `espeak-ng-data/`.
+
+The same presets work through the existing local speech API.
+
+```json
+{"model":"sherpa-onnx","voice":"hf_alpha","language":"Hindi","input":"नमस्कार! आपका स्वागत है।","response_format":"wav"}
+```
+
+Send the request to `POST /v1/audio/speech` using the API's configured
+authentication. The request's language reaches Kokoro's phonemizer on every
+call. Auto derives Hindi from a selected Hindi preset. With no selected voice,
+an explicit Hindi request uses `hf_alpha` for this archive.
+
+Kokoro uses native 24 kHz output. Its eSpeak frontend exposes English, Spanish,
+French, Hindi, Italian, and Brazilian Portuguese. Kokoro's weights are Apache-2.0
+licensed. The archive also includes separate eSpeak licence terms. Review the
+included files before redistribution. [Upstream model](https://huggingface.co/hexgrad/Kokoro-82M)
+
+Hindi is also available through the existing Piper path with the official
+`vits-piper-hi_IN-pratham-medium` and `vits-piper-hi_IN-priyamvada-medium`
+archives. Their model cards declare CC BY-NC-SA 4.0 dataset terms and native
+22.05 kHz output.
+
 ## Licences
 
 Models supplied through this directory remain subject to their own licence
@@ -75,8 +117,8 @@ the unpacked folder before using or distributing generated audio.
   its own sample rate is used.
 - CPU is the universal baseline; the CUDA onnxruntime provider is available
   on Linux/Windows installs.
-- **No cloning**: voices come from the model itself. Multi-speaker VITS
-  models select a voice by numeric speaker id; speed is supported.
+- **No cloning**: voices come from the model itself. Multi-speaker VITS and
+  Kokoro models select a voice by numeric speaker id; speed is supported.
 - Languages depend entirely on the model you download.
 
 ## Known limits

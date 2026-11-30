@@ -4039,14 +4039,26 @@ class SherpaOnnxBackend(TTSBackend):
     # generate() calls VITS generate(text, sid, speed) — no knobs (#3654).
     supports_num_step = False
     supports_guidance_scale = False
+    # IDs of the Hindi voice packs in the official Kokoro v1.0 archive.
+    KOKORO_HINDI_VOICES = {"hf_alpha": 31, "hf_beta": 32, "hm_omega": 33, "hm_psi": 34}
+    DEFAULT_VOICE = "hf_alpha"
 
     def __init__(self):
         self._tts = None
         self._model_dir = os.environ.get("OMNIVOICE_SHERPA_MODEL", "")
+        self._is_kokoro = False
 
     def model_identity(self) -> Optional[str]:
         model_dir = (self._model_dir or "").strip()
         return os.path.basename(os.path.normpath(model_dir)) if model_dir else None
+
+    def active_preset_voices(self) -> list[str]:
+        # Other exports can use a different roster and numeric speaker IDs.
+        if self.model_identity() == "kokoro-multi-lang-v1_0" and os.path.isfile(
+            os.path.join(self._model_dir, "voices.bin")
+        ):
+            return list(self.KOKORO_HINDI_VOICES)
+        return []
 
     @classmethod
     def is_available(cls) -> tuple[bool, str]:
@@ -4090,6 +4102,9 @@ class SherpaOnnxBackend(TTSBackend):
 
     @property
     def supported_languages(self) -> list[str]:
+        if os.path.isfile(os.path.join(self._model_dir, "voices.bin")):
+            # Kokoro v1.0 languages supported by the eSpeak frontend.
+            return ["en", "es", "fr", "hi", "it", "pt"]
         return ["multi"]  # depends on loaded model
 
     def _ensure_loaded(self):
@@ -4117,15 +4132,27 @@ class SherpaOnnxBackend(TTSBackend):
             )
 
         logger.info("Loading sherpa-onnx TTS from %s", self._model_dir)
-        config = sherpa_onnx.OfflineTtsConfig(
-            model=sherpa_onnx.OfflineTtsModelConfig(
+        voices_file = os.path.join(self._model_dir, "voices.bin")
+        self._is_kokoro = os.path.isfile(voices_file)
+        if self._is_kokoro:
+            model_config = sherpa_onnx.OfflineTtsModelConfig(
+                kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(
+                    model=model_file,
+                    voices=voices_file,
+                    tokens=tokens_file,
+                    data_dir=os.path.join(self._model_dir, "espeak-ng-data"),
+                    lang="en-us",
+                )
+            )
+        else:
+            model_config = sherpa_onnx.OfflineTtsModelConfig(
                 vits=sherpa_onnx.OfflineTtsVitsModelConfig(
                     model=model_file,
                     tokens=tokens_file,
                     **_sherpa_vits_extras(self._model_dir),
                 )
             )
-        )
+        config = sherpa_onnx.OfflineTtsConfig(model=model_config)
         self._tts = sherpa_onnx.OfflineTts(config)
 
     def generate(self, text: str, **kw) -> torch.Tensor:
@@ -4133,10 +4160,41 @@ class SherpaOnnxBackend(TTSBackend):
         self._ensure_loaded()
 
         speed = float(kw.get("speed", 1.0))
-        # sherpa-onnx speaker ID (for multi-speaker VITS models)
+        # sherpa-onnx speaker ID for VITS and Kokoro preset voices.
         sid = int(kw.get("speaker_id", 0))
 
-        audio = self._tts.generate(text, sid=sid, speed=speed)
+        if self._is_kokoro:
+            import sherpa_onnx
+
+            language = kw.get("language")
+            if isinstance(language, str) and language.strip().lower() == "british english":
+                language = "en-GB"
+            code = self._check_language(language)
+            presets = self.active_preset_voices()
+            voice = kw.get("voice")
+            if voice is not None:
+                if str(voice).isdecimal():
+                    sid = int(voice)
+                elif voice in presets:
+                    sid = self.KOKORO_HINDI_VOICES[voice]
+                else:
+                    raise TTSInputError(f"Unknown Kokoro preset voice: {voice!r}")
+            if code is None:
+                code = "hi" if presets and sid in self.KOKORO_HINDI_VOICES.values() else "en"
+            if code == "hi" and voice is None and "speaker_id" not in kw and presets:
+                sid = self.KOKORO_HINDI_VOICES[self.DEFAULT_VOICE]
+            if code == "en":
+                dialect = str(language).strip().lower().replace("_", "-")
+                code = "en-gb" if dialect == "en-gb" else "en-us"
+            elif code == "pt":
+                code = "pt-br"
+            generation = sherpa_onnx.GenerationConfig()
+            generation.sid = sid
+            generation.speed = speed
+            generation.extra = {"lang": code}
+            audio = self._tts.generate(text, generation)
+        else:
+            audio = self._tts.generate(text, sid=sid, speed=speed)
         wav = np.array(audio.samples, dtype=np.float32)
         wav = torch.from_numpy(wav).unsqueeze(0)  # (1, n_samples)
         return wav
@@ -4432,6 +4490,8 @@ def voice_design_support(cls) -> Optional[bool]:
 def preset_voices_of(cls) -> list[str]:
     """Built-in voice ids an engine class exposes for selection (empty if none)."""
     voices = getattr(cls, "PRESET_VOICES", None)
+    if voices is None and callable(getattr(cls, "active_preset_voices", None)):
+        voices = cls().active_preset_voices()
     if not isinstance(voices, (list, tuple)):
         return []
     return [v for v in voices if isinstance(v, str)]
