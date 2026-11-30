@@ -1,0 +1,70 @@
+{
+  "status": "complete",
+  "model": "OpenAI Whisper base.en, sherpa-onnx float32 ONNX conversion",
+  "model_source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2",
+  "model_license": "MIT (Whisper)",
+  "model_signature": "{\"decoder\": \"4f49d5d76f95e6f6da717e3d50e271f21fd2ecac10b7dc566ba6b14924c68792\", \"encoder\": \"f7eebd67fd79ede97c822439a3d88035ec26ac573db5e8a2a5dd45027e39c22c\", \"tokens\": \"306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930\"}",
+  "model_sha256": {
+    "encoder": "f7eebd67fd79ede97c822439a3d88035ec26ac573db5e8a2a5dd45027e39c22c",
+    "decoder": "4f49d5d76f95e6f6da717e3d50e271f21fd2ecac10b7dc566ba6b14924c68792",
+    "tokens": "306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930"
+  },
+  "runtime_version": "1.13.6",
+  "provider": "cpu",
+  "threads": 2,
+  "expected_turns": 1,
+  "evaluated_turns": 1,
+  "cached_turns_this_run": 0,
+  "reference_words": 6,
+  "errors": 3,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "word_error_rate": 0.5,
+  "word_accuracy_one_minus_wer": 0.5,
+  "audio_seconds_evaluated": 1.9736961451247166,
+  "decode_seconds_total": 0.5223298309999791,
+  "model_load_seconds_this_run": 0.778328694000038,
+  "wall_seconds_this_run": 1.3026058420000481,
+  "cpu_seconds_this_run": 1.870888614,
+  "peak_process_ram_bytes": 550920192,
+  "normalization": "Lowercase, accents/punctuation removed, apostrophes removed within words, digits expanded with num2words, hyphens split. Levenshtein word alignment, deterministic substitution/deletion/insertion tie order.",
+  "limitations": "Whisper base.en errors include recognition mistakes. WER measures this model's agreement with the reference and cannot establish naturalness, speaker identity, pronunciation correctness, or perceived quality. No subjective listening score was measured.",
+  "turns": [
+    {
+      "id": "single",
+      "speaker": null,
+      "file": "feature_tests/pronunciation_initial.wav",
+      "audio_sha256": "350c9392f37c4fa6a90fb00838f678bce7b94d7be855898cba338a68d6a2c7b7",
+      "reference": "The Rio Negro meets the Amazon.",
+      "hypothesis": "The re-own Agerometes the Amazon",
+      "duration_seconds": 1.9736961451247166,
+      "decode_seconds": 0.5223298309999791,
+      "reference_words": 6,
+      "hypothesis_words": 6,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0,
+      "errors": 3,
+      "wer": 0.5,
+      "operations": [
+        {
+          "operation": "substitution",
+          "reference": "rio",
+          "hypothesis": "re"
+        },
+        {
+          "operation": "substitution",
+          "reference": "negro",
+          "hypothesis": "own"
+        },
+        {
+          "operation": "substitution",
+          "reference": "meets",
+          "hypothesis": "agerometes"
+        }
+      ]
+    }
+  ],
+  "original_file_renamed_after_evaluation": true
+}

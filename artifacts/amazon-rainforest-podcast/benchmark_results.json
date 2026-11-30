@@ -1,0 +1,799 @@
+{
+  "title": "Inside the Amazon: The Living Heart of Earth",
+  "repository_commit": "fcd54f246fd4b1588768b80acb6675325ab56c3a",
+  "hardware": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "cpu": "AMD EPYC9V74 virtual CPUs",
+    "logical_cpus": 5,
+    "gpu": "No GPU exposed",
+    "ram_bytes": 35743748096
+  },
+  "spoken_words": 2638,
+  "dialogue_segments": 101,
+  "successful_segments": 101,
+  "failed_final_segments": 0,
+  "inference_retries": 0,
+  "refined_turn_ids": [
+    8,
+    91
+  ],
+  "unchanged_turns_reused_on_refinement": 99,
+  "generation_seconds_including_model_load_and_refinement": 853.6395471949999,
+  "initial_episode_generation_process": {
+    "wall_seconds": 830.118904972,
+    "cpu_seconds": 825.9,
+    "average_process_cpu_percent": 99.49177100452347,
+    "peak_process_rss_bytes": 1291956224,
+    "rss_sampling_interval_seconds": 0.25,
+    "gpu": null,
+    "vram_bytes": null
+  },
+  "refinement_process": {
+    "wall_seconds": 23.520642222999868,
+    "cpu_seconds": 23.619999999999997,
+    "average_process_cpu_percent": 100.42242799349658,
+    "peak_process_rss_bytes": 985333760,
+    "rss_sampling_interval_seconds": 0.25,
+    "gpu": null,
+    "vram_bytes": null
+  },
+  "mastering_process": {
+    "wall_seconds": 355.076805358,
+    "peak_summed_process_tree_rss_bytes": 2504679424,
+    "rss_sampling_interval_seconds": 0.25,
+    "cpu_seconds_including_ffmpeg": 373.68588,
+    "exit_code": 0,
+    "memory_method": "Sampled sum of resident set sizes for mastering Python process and active ffmpeg children; shared pages may be counted repeatedly"
+  },
+  "timing_scope": "Episode generation and two-turn refinement. Downloads, research, auditions, calibration, comparison tests, ASR and mastering are recorded separately and excluded from this generation total.",
+  "real_time_factor_native_audio": 0.6879729470856835,
+  "real_time_factor_final_audio": 0.711365288971729,
+  "raw_audio_seconds": 1240.8039455782314,
+  "mastered_audio_seconds": 1200.0016875,
+  "native_sample_rate": 22050,
+  "master_sample_rate": 48000,
+  "peak_inference_rss_bytes": 1291956224,
+  "gpu_and_vram": "No GPU exposed; VRAM not applicable",
+  "exports": {
+    "amazon_rainforest_clean.wav": {
+      "duration_seconds": 1200.0016875,
+      "sample_rate": 48000,
+      "channels": 2,
+      "file_bytes": 345600714,
+      "sha256": "227ae55411876147d870b16a07c26a831fe456cecddeb3fab2e593a5e16b7002",
+      "nonfinite_samples": 0,
+      "sample_peak_dbfs": -1.1998396722638558,
+      "full_scale_samples": 0,
+      "longest_quiet_run_seconds_at_minus55_dbfs": 0.7,
+      "quiet_fraction_at_minus55_dbfs": 0.024583333333333332,
+      "loudness": {
+        "input_i": -16.0,
+        "input_tp": -1.2,
+        "input_lra": 3.3,
+        "input_thresh": -26.11,
+        "output_i": -15.96,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.06,
+        "normalization_type": "dynamic",
+        "target_offset": -0.04
+      },
+      "true_peak_passed": true,
+      "playable_decode_passed": true,
+      "premaster_loudness": {
+        "input_i": -22.87,
+        "input_tp": -6.88,
+        "input_lra": 3.2,
+        "input_thresh": -32.97,
+        "output_i": -16.06,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.16,
+        "normalization_type": "dynamic",
+        "target_offset": 0.06
+      }
+    },
+    "amazon_rainforest_clean.mp3": {
+      "duration_seconds": 1200.0016875,
+      "sample_rate": 48000,
+      "channels": 2,
+      "file_bytes": 28801903,
+      "sha256": "f9016299ea2521d0f41feefad8bce1fef234dda0b6169e50691b7f8167d7ed83",
+      "nonfinite_samples": 0,
+      "sample_peak_dbfs": -1.4487704957495973,
+      "full_scale_samples": 0,
+      "longest_quiet_run_seconds_at_minus55_dbfs": 0.7,
+      "quiet_fraction_at_minus55_dbfs": 0.024583333333333332,
+      "loudness": {
+        "input_i": -16.27,
+        "input_tp": -1.44,
+        "input_lra": 3.2,
+        "input_thresh": -26.37,
+        "output_i": -15.96,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.06,
+        "normalization_type": "dynamic",
+        "target_offset": -0.04
+      },
+      "true_peak_passed": true,
+      "playable_decode_passed": true,
+      "mp3_encoder_gain_db": 0.0
+    },
+    "amazon_rainforest_cinematic.wav": {
+      "duration_seconds": 1200.0016875,
+      "sample_rate": 48000,
+      "channels": 2,
+      "file_bytes": 345600714,
+      "sha256": "7aa3238639fceca64f3b63f3f7fdaf3feb8857647a235a4394312ee408ebe0e8",
+      "nonfinite_samples": 0,
+      "sample_peak_dbfs": -1.1998396722638558,
+      "full_scale_samples": 0,
+      "longest_quiet_run_seconds_at_minus55_dbfs": 0.7,
+      "quiet_fraction_at_minus55_dbfs": 0.020833333333333332,
+      "loudness": {
+        "input_i": -16.0,
+        "input_tp": -1.2,
+        "input_lra": 3.2,
+        "input_thresh": -26.11,
+        "output_i": -15.96,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.07,
+        "normalization_type": "dynamic",
+        "target_offset": -0.04
+      },
+      "true_peak_passed": true,
+      "playable_decode_passed": true,
+      "premaster_loudness": {
+        "input_i": -22.87,
+        "input_tp": -6.87,
+        "input_lra": 3.2,
+        "input_thresh": -32.98,
+        "output_i": -16.06,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.17,
+        "normalization_type": "dynamic",
+        "target_offset": 0.06
+      }
+    },
+    "amazon_rainforest_cinematic.mp3": {
+      "duration_seconds": 1200.0016875,
+      "sample_rate": 48000,
+      "channels": 2,
+      "file_bytes": 28801903,
+      "sha256": "1a3520959da5d12012431a61ab77ef3b95447feb7fdc63baf07b18a2fb5412f2",
+      "nonfinite_samples": 0,
+      "sample_peak_dbfs": -1.4443723192317663,
+      "full_scale_samples": 0,
+      "longest_quiet_run_seconds_at_minus55_dbfs": 0.7,
+      "quiet_fraction_at_minus55_dbfs": 0.021,
+      "loudness": {
+        "input_i": -16.27,
+        "input_tp": -1.44,
+        "input_lra": 3.2,
+        "input_thresh": -26.38,
+        "output_i": -15.96,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.07,
+        "normalization_type": "dynamic",
+        "target_offset": -0.04
+      },
+      "true_peak_passed": true,
+      "playable_decode_passed": true,
+      "mp3_encoder_gain_db": 0.0
+    }
+  },
+  "transcription": {
+    "tiny_en": {
+      "evaluated_turns": 101,
+      "reference_words": 2642,
+      "errors": 131,
+      "word_error_rate": 0.04958364875094625,
+      "decode_seconds_total": 90.38236560300038
+    },
+    "base_en": {
+      "evaluated_turns": 101,
+      "reference_words": 2642,
+      "errors": 92,
+      "word_error_rate": 0.0348221044663134,
+      "decode_seconds_total": 153.4779836290004
+    }
+  },
+  "features_passed": [
+    "Real local float32 TTS through the repository adapter",
+    "101 ordered two-voice longform segments and native assembly",
+    "Fixed male US and female UK preset identity mapping",
+    "Several auditions and same-text model comparison",
+    "Repository dialogue parser and pause, speed, rate-based emphasis controls",
+    "Supported pronunciation override after revised respelling",
+    "Intentional short-sample interruption followed by cached recovery",
+    "99 unchanged turns reused during final two-turn refinement",
+    "Stereo loudness-balanced WAV and MP3 exports",
+    "20-minute duration, playable decode, no full-scale or nonfinite samples",
+    "Independent full-episode local ASR with two models"
+  ],
+  "features_unsupported": [
+    "Voice design",
+    "Neural laughter and sigh direction",
+    "Whisper direction",
+    "Written emotion instructions",
+    "Generation seed control"
+  ],
+  "features_failed_or_limited": [
+    "Institutional scientific source pages returned proxy HTTP403. Live full-text verification remains incomplete.",
+    "AudioSeal model retrieval returned proxy HTTP403. The existing provenance hook ran and its normal failure handling passed through speech. Invisible watermark embedding was not achieved.",
+    "Subjective listening, accent authenticity, long-term perceived identity, emotional acting, and professional-platform naturalness ranking were not evaluated.",
+    "ASR word disagreement combines recognition and synthesis effects. It is not a perceptual quality score.",
+    "Subtitle timing inside each measured turn is interpolated. Word alignment was not performed.",
+    "HTTP batch-queue endpoints, GPU acceleration, and other operating systems were not exercised."
+  ],
+  "feature_test_measurements": {
+    "deliberate_interruption_exercised": true,
+    "resume_cache_hits": 1,
+    "repeat_cache_hits": 4,
+    "cached_repeat_max_absolute_difference": 3.051571547985077e-05,
+    "duration_seconds": 3.8046258503401362,
+    "parsed_spans": [
+      {
+        "voice_id": "Alex",
+        "text": "Listen to the",
+        "pause_ms_after": 0,
+        "speed": null,
+        "join": "continue"
+      },
+      {
+        "voice_id": "Alex",
+        "text": "living forest",
+        "pause_ms_after": 0,
+        "speed": 0.85,
+        "join": "continue"
+      },
+      {
+        "voice_id": "Alex",
+        "text": ".",
+        "pause_ms_after": 500,
+        "speed": null
+      },
+      {
+        "voice_id": "Maya",
+        "text": "Every tree matters.",
+        "pause_ms_after": 0,
+        "speed": 0.92
+      }
+    ],
+    "pause_speed_emphasis_parser_executed": true,
+    "pronunciation_override_executed": true,
+    "pronunciation_input": "The [[Rio Negro|Rio Nehgro]] is a dark-water river in the Amazon basin.",
+    "emotion_laughter_sigh_whisper_voice_design_seed": "unsupported by selected adapter"
+  },
+  "models": {
+    "created_at_utc": "2026-11-30T01:06:56.119918+00:00",
+    "repository_commit": "fcd54f246fd4b1588768b80acb6675325ab56c3a",
+    "purpose": "Local noncommercial synthetic podcast evaluation. Fictional characters use documented preset voices. No unauthorized cloning or external speech synthesis.",
+    "models": [
+      {
+        "model_name": "vits-piper-en_US-ryan-high",
+        "role": "selected",
+        "fictional_character": "Alex",
+        "engine": "sherpa-onnx via repository SherpaOnnxBackend",
+        "model_family": "VITS/Piper",
+        "local_model_directory": "${PODCAST_MODEL_DIR}/vits-piper-en_US-ryan-high",
+        "sample_rate_hz": 22050,
+        "precision": "float32",
+        "speaker_identity": "US English male preset",
+        "declared_license_or_terms": "CC-BY-NC-SA-4.0",
+        "license_notes": "RyanSpeech. The model card declares the dataset licence CC BY-NC-SA 4.0. Used for the requested noncommercial evaluation. No general output ownership clearance is inferred.",
+        "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-ryan-high.tar.bz2",
+        "github_release_tag": "tts-models",
+        "github_tag_commit_observed": "38ad05bdf8163e31275288d4e9945508d34cbf25",
+        "revision_note": "The tts-models release tag and assets are mutable. The recorded SHA256 identifies the exact downloaded archive and model bytes. No immutable upstream model commit was supplied by these archives.",
+        "archive": {
+          "filename": "vits-piper-en_US-ryan-high.tar.bz2",
+          "size_bytes": 115630708,
+          "sha256": "6a71edf4d308b9cb2eaeadc8d1f3c6bf96120ecb7fe52c29a2b6e139c59760ed"
+        },
+        "model_file": {
+          "filename": "en_US-ryan-high.onnx",
+          "size_bytes": 120786923,
+          "sha256": "4343c10fd88301574d2012b3d006fa5fc8fdf18d04ca9564ef399eed180d8788"
+        },
+        "onnx_producer": {
+          "name": "pytorch",
+          "version": "1.11.0"
+        },
+        "onnx_metadata": {
+          "model_type": "vits",
+          "comment": "piper",
+          "language": "English",
+          "voice": "en-us",
+          "has_espeak": "1",
+          "n_speakers": "1",
+          "sample_rate": "22050"
+        },
+        "parameter_measurement": {
+          "training_parameter_count": null,
+          "training_parameter_count_status": "not established",
+          "serialized_initializer_elements": 28290806,
+          "initializer_tensor_count": 510,
+          "initializer_elements_by_dtype": {
+            "FLOAT": 28290731,
+            "INT64": 74,
+            "INT32": 1
+          },
+          "method": "Loaded the exact downloaded ONNX graph with onnx 1.23.2 and summed the product of dimensions of every graph.initializer tensor. These inference graph values include fixed buffers and constants and exclude removed training components, so they are not asserted as an exact training parameter count."
+        },
+        "archived_model_card": {
+          "path": "model_cards/vits-piper-en_US-ryan-high-ARCHIVE_MODEL_CARD.md",
+          "sha256": "7c3b337dd4e96c3f311f476118b15d93867aefa4bee54263e250c45f759fad0d"
+        },
+        "current_primary_model_card": {
+          "path": "model_cards/vits-piper-en_US-ryan-high-GITHUB_MODEL_CARD.md",
+          "url": "https://raw.githubusercontent.com/rhasspy/piper-samples/1a510ef8b0b1aa20fdc7f5db8753efcce65c0188/samples/en/en_US/ryan/high/MODEL_CARD",
+          "sha256": "7c3b337dd4e96c3f311f476118b15d93867aefa4bee54263e250c45f759fad0d",
+          "size_bytes": 265
+        },
+        "auxiliary_files": [
+          {
+            "filename": "MODEL_CARD",
+            "size_bytes": 265,
+            "sha256": "7c3b337dd4e96c3f311f476118b15d93867aefa4bee54263e250c45f759fad0d"
+          },
+          {
+            "filename": "en_US-ryan-high.onnx.json",
+            "size_bytes": 4166,
+            "sha256": "c6d3b98f08315cb4bebf0d49d50fc4ff491b503c64b940cd3d5ca28543b48011"
+          },
+          {
+            "filename": "tokens.txt",
+            "size_bytes": 763,
+            "sha256": "42d1a69ed2b91a51928a711aa228ed9f3dc021c6d359a3e9c4f37eb1d20f80bd"
+          }
+        ],
+        "phonemizer_component": {
+          "name": "eSpeak NG data",
+          "license": "GPL-3.0",
+          "license_evidence": {
+            "path": "model_cards/espeak_ng_license.txt",
+            "url": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/master/COPYING",
+            "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+            "size_bytes": 35147
+          },
+          "note": "Bundled espeak-ng-data terms apply to redistribution of these runtime assets. Dataset and voice rights remain separate."
+        },
+        "inference_executed": true
+      },
+      {
+        "model_name": "vits-piper-en_GB-cori-high",
+        "role": "selected",
+        "fictional_character": "Maya",
+        "engine": "sherpa-onnx via repository SherpaOnnxBackend",
+        "model_family": "VITS/Piper",
+        "local_model_directory": "${PODCAST_MODEL_DIR}/vits-piper-en_GB-cori-high",
+        "sample_rate_hz": 22050,
+        "precision": "float32",
+        "speaker_identity": "UK English female preset",
+        "declared_license_or_terms": "Public domain recordings, as declared by the model card",
+        "license_notes": "The archived model card states public-domain LibriVox recordings and training from scratch. This is model-card evidence, with no standalone weight-specific licence in the archive.",
+        "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_GB-cori-high.tar.bz2",
+        "github_release_tag": "tts-models",
+        "github_tag_commit_observed": "38ad05bdf8163e31275288d4e9945508d34cbf25",
+        "revision_note": "The tts-models release tag and assets are mutable. The recorded SHA256 identifies the exact downloaded archive and model bytes. No immutable upstream model commit was supplied by these archives.",
+        "archive": {
+          "filename": "vits-piper-en_GB-cori-high.tar.bz2",
+          "size_bytes": 115574061,
+          "sha256": "42922f07738fcde2e49eed4e959635692f73b933de35a6b7c1010162ff566292"
+        },
+        "model_file": {
+          "filename": "en_GB-cori-high.onnx",
+          "size_bytes": 114219480,
+          "sha256": "006bb4db48e066f7f1be91d218db3b76617a707196271694ca6455d7bbd13842"
+        },
+        "onnx_producer": {
+          "name": "pytorch",
+          "version": "2.1.2"
+        },
+        "onnx_metadata": {
+          "model_type": "vits",
+          "comment": "piper",
+          "language": "English",
+          "voice": "en",
+          "has_espeak": "1",
+          "n_speakers": "1",
+          "sample_rate": "22050"
+        },
+        "parameter_measurement": {
+          "training_parameter_count": null,
+          "training_parameter_count_status": "not established",
+          "serialized_initializer_elements": 28314907,
+          "initializer_tensor_count": 460,
+          "initializer_elements_by_dtype": {
+            "FLOAT": 28314907
+          },
+          "method": "Loaded the exact downloaded ONNX graph with onnx 1.23.2 and summed the product of dimensions of every graph.initializer tensor. These inference graph values include fixed buffers and constants and exclude removed training components, so they are not asserted as an exact training parameter count."
+        },
+        "archived_model_card": {
+          "path": "model_cards/vits-piper-en_GB-cori-high-ARCHIVE_MODEL_CARD.md",
+          "sha256": "136e7bd168b6c35b4a5df01a0253297e5773b5775ceae0af5160f264aa58208f"
+        },
+        "current_primary_model_card": {
+          "path": "model_cards/vits-piper-en_GB-cori-high-GITHUB_MODEL_CARD.md",
+          "url": "https://raw.githubusercontent.com/rhasspy/piper-samples/1a510ef8b0b1aa20fdc7f5db8753efcce65c0188/samples/en/en_GB/cori/high/MODEL_CARD",
+          "sha256": "136e7bd168b6c35b4a5df01a0253297e5773b5775ceae0af5160f264aa58208f",
+          "size_bytes": 468
+        },
+        "auxiliary_files": [
+          {
+            "filename": "MODEL_CARD",
+            "size_bytes": 468,
+            "sha256": "136e7bd168b6c35b4a5df01a0253297e5773b5775ceae0af5160f264aa58208f"
+          },
+          {
+            "filename": "en_GB-cori-high.onnx.json",
+            "size_bytes": 4963,
+            "sha256": "9e7fb5b5671612c22f3c81cbe46c1ae87b031a4632bcb509e499dad6f1e2adec"
+          },
+          {
+            "filename": "tokens.txt",
+            "size_bytes": 940,
+            "sha256": "ef3a7e4a8d1af0c9d4dc45aaae1a6242ebe24a7ed6f3d025a49eb29682784c6d"
+          }
+        ],
+        "phonemizer_component": {
+          "name": "eSpeak NG data",
+          "license": "GPL-3.0",
+          "license_evidence": {
+            "path": "model_cards/espeak_ng_license.txt",
+            "url": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/master/COPYING",
+            "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+            "size_bytes": 35147
+          },
+          "note": "Bundled espeak-ng-data terms apply to redistribution of these runtime assets. Dataset and voice rights remain separate."
+        },
+        "inference_executed": true
+      },
+      {
+        "model_name": "vits-piper-en_GB-jenny_dioco-medium",
+        "role": "comparison_candidate",
+        "fictional_character": null,
+        "engine": "sherpa-onnx via repository SherpaOnnxBackend",
+        "model_family": "VITS/Piper",
+        "local_model_directory": "${PODCAST_MODEL_DIR}/vits-piper-en_GB-jenny_dioco-medium",
+        "sample_rate_hz": 22050,
+        "precision": "float32",
+        "speaker_identity": "Irish female voice, packaged under en_GB",
+        "declared_license_or_terms": "Jenny dataset attribution terms, plus unresolved Lessac-base scope",
+        "license_notes": "The source dataset expressly permits commercial use with interface attribution as Jenny, preferably Jenny (Dioco). The archive card says fine-tuned from Lessac medium. The current GitHub mirror card describes a newer Hifi-TTS-derived model. Preserve the archive evidence. Lessac-base terms remain unverified.",
+        "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_GB-jenny_dioco-medium.tar.bz2",
+        "github_release_tag": "tts-models",
+        "github_tag_commit_observed": "38ad05bdf8163e31275288d4e9945508d34cbf25",
+        "revision_note": "The tts-models release tag and assets are mutable. The recorded SHA256 identifies the exact downloaded archive and model bytes. No immutable upstream model commit was supplied by these archives.",
+        "archive": {
+          "filename": "vits-piper-en_GB-jenny_dioco-medium.tar.bz2",
+          "size_bytes": 67225842,
+          "sha256": "a0888024569bafbefc05a4b48ddf8419d8dbbf3205f4af37cf7c6f1a87cc20c5"
+        },
+        "model_file": {
+          "filename": "en_GB-jenny_dioco-medium.onnx",
+          "size_bytes": 63201430,
+          "sha256": "bd5207a2752d8766a8b771437776fd7575031a9f9876eaf13b8db778b150993a"
+        },
+        "onnx_producer": {
+          "name": "pytorch",
+          "version": "2.0.0"
+        },
+        "onnx_metadata": {
+          "model_type": "vits",
+          "comment": "piper",
+          "language": "English",
+          "voice": "en-gb-x-rp",
+          "has_espeak": "1",
+          "n_speakers": "1",
+          "sample_rate": "22050"
+        },
+        "parameter_measurement": {
+          "training_parameter_count": null,
+          "training_parameter_count_status": "not established",
+          "serialized_initializer_elements": 15650556,
+          "initializer_tensor_count": 401,
+          "initializer_elements_by_dtype": {
+            "FLOAT": 15650475,
+            "INT64": 80,
+            "INT32": 1
+          },
+          "method": "Loaded the exact downloaded ONNX graph with onnx 1.23.2 and summed the product of dimensions of every graph.initializer tensor. These inference graph values include fixed buffers and constants and exclude removed training components, so they are not asserted as an exact training parameter count."
+        },
+        "archived_model_card": {
+          "path": "model_cards/vits-piper-en_GB-jenny_dioco-medium-ARCHIVE_MODEL_CARD.md",
+          "sha256": "bc8aec32196ab14f46260ab6e002cf004b0793ddd7886011145fe00106e20d45"
+        },
+        "current_primary_model_card": {
+          "path": "model_cards/vits-piper-en_GB-jenny_dioco-medium-GITHUB_MODEL_CARD.md",
+          "url": "https://raw.githubusercontent.com/rhasspy/piper-samples/1a510ef8b0b1aa20fdc7f5db8753efcce65c0188/samples/en/en_GB/jenny_dioco/medium/MODEL_CARD",
+          "sha256": "851f5b7ffe4b50ff3235192baef96a1943cda6b4bfa1c9badcf6cf78b6ffc292",
+          "size_bytes": 475
+        },
+        "auxiliary_files": [
+          {
+            "filename": "MODEL_CARD",
+            "size_bytes": 298,
+            "sha256": "bc8aec32196ab14f46260ab6e002cf004b0793ddd7886011145fe00106e20d45"
+          },
+          {
+            "filename": "en_GB-jenny_dioco-medium.onnx.json",
+            "size_bytes": 4895,
+            "sha256": "a9a7a93a317c9a3cb6563e37eb057df9ef09c06188a8a4341b0fcb58cba54dd4"
+          },
+          {
+            "filename": "tokens.txt",
+            "size_bytes": 921,
+            "sha256": "87c8ef66eae5473ed0cc0366b3964c736ca6c5f676c979522ea31234e47430b9"
+          }
+        ],
+        "phonemizer_component": {
+          "name": "eSpeak NG data",
+          "license": "GPL-3.0",
+          "license_evidence": {
+            "path": "model_cards/espeak_ng_license.txt",
+            "url": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/master/COPYING",
+            "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+            "size_bytes": 35147
+          },
+          "note": "Bundled espeak-ng-data terms apply to redistribution of these runtime assets. Dataset and voice rights remain separate."
+        },
+        "inference_executed": false,
+        "evaluation_status": "Downloaded and licensing inspected; not synthesized or selected"
+      },
+      {
+        "model_name": "vits-vctk",
+        "role": "smoke_and_comparison",
+        "fictional_character": null,
+        "engine": "sherpa-onnx via repository SherpaOnnxBackend",
+        "model_family": "VITS/VCTK",
+        "local_model_directory": "${PODCAST_MODEL_DIR}/vits-vctk",
+        "sample_rate_hz": 22050,
+        "precision": "float32",
+        "speaker_identity": "109 English preset speaker IDs, specific gender and accent unverified here",
+        "declared_license_or_terms": "MIT code. Weight-specific licence not established by the archive",
+        "license_notes": "The conversion documentation identifies the original VITS author model trained on VCTK. The archive contains no model card or standalone weight licence. Source-code MIT terms alone do not establish all model or voice rights.",
+        "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-vctk.tar.bz2",
+        "github_release_tag": "tts-models",
+        "github_tag_commit_observed": "38ad05bdf8163e31275288d4e9945508d34cbf25",
+        "revision_note": "The tts-models release tag and assets are mutable. The recorded SHA256 identifies the exact downloaded archive and model bytes. No immutable upstream model commit was supplied by these archives.",
+        "archive": {
+          "filename": "vits-vctk.tar.bz2",
+          "size_bytes": 151758892,
+          "sha256": "4f0a02db66914b3760b144cebc004e65dd4d1aeef43379f2b058849e74002490"
+        },
+        "model_file": {
+          "filename": "vits-vctk.onnx",
+          "size_bytes": 121285056,
+          "sha256": "b70f41c0bbc9cc849778b94ba5a2ee195e80bca16c8f48a4c772ffbae9d3cc0c"
+        },
+        "onnx_producer": {
+          "name": "pytorch",
+          "version": "1.13.0"
+        },
+        "onnx_metadata": {
+          "model_type": "vits",
+          "comment": "vctk",
+          "language": "English",
+          "add_blank": "1",
+          "n_speakers": "109",
+          "sample_rate": "22050",
+          "punctuation": "; : , . ! ? ¡ ¿ — … \" « » “ ”  "
+        },
+        "parameter_measurement": {
+          "training_parameter_count": null,
+          "training_parameter_count_status": "not established",
+          "serialized_initializer_elements": 30087771,
+          "initializer_tensor_count": 473,
+          "initializer_elements_by_dtype": {
+            "FLOAT": 30087771
+          },
+          "method": "Loaded the exact downloaded ONNX graph with onnx 1.23.2 and summed the product of dimensions of every graph.initializer tensor. These inference graph values include fixed buffers and constants and exclude removed training components, so they are not asserted as an exact training parameter count."
+        },
+        "auxiliary_files": [
+          {
+            "filename": "lexicon.txt",
+            "size_bytes": 36727245,
+            "sha256": "4b862055ff17db41310498d3f121a8e343829df63aba016c2dc26bf82ea3b8aa"
+          },
+          {
+            "filename": "tokens.txt",
+            "size_bytes": 1084,
+            "sha256": "5fee2c6b238d712287f2ecb08f34a8a8b413bcb7390862ef6fb6fd6f0f8d3a17"
+          },
+          {
+            "filename": "vits-vctk.int8.onnx",
+            "size_bytes": 39845472,
+            "sha256": "1981e43d4aee9a28398fd3cfe52b5cac41dd94fe0b1796e4465a0f658c1f7446"
+          }
+        ]
+      }
+    ],
+    "asr_model": {
+      "model_name": "Whisper tiny.en ONNX",
+      "role": "transcription_quality_assurance",
+      "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-tiny.en.tar.bz2",
+      "github_release_tag": "asr-models",
+      "github_tag_commit_observed": "38ad05bdf8163e31275288d4e9945508d34cbf25",
+      "archive": {
+        "filename": "sherpa-onnx-whisper-tiny.en.tar.bz2",
+        "size_bytes": 118071777,
+        "sha256": "2bd6cf965c8bb3e068ef9fa2191387ee63a9dfa2a4e37582a8109641c20005dd"
+      },
+      "available_model_files": [
+        {
+          "filename": "tiny.en-decoder.int8.onnx",
+          "size_bytes": 89853865,
+          "sha256": "06c0e6ff6348d427e51839219d1c886c18cfdf411e629e33f5e1679bff9c1527"
+        },
+        {
+          "filename": "tiny.en-decoder.onnx",
+          "size_bytes": 114504265,
+          "sha256": "54d5a5fd2a757175aeb70a837a8404fc9c31b659610724694f5a0e2c51715f94"
+        },
+        {
+          "filename": "tiny.en-encoder.int8.onnx",
+          "size_bytes": 12937772,
+          "sha256": "0ce578b827c94a961aacb8fa14b02f096504b337e5c94be37c36238cbe3e8bc6"
+        },
+        {
+          "filename": "tiny.en-encoder.onnx",
+          "size_bytes": 37647080,
+          "sha256": "dc7de696432d97a3d64387800b230ac69d18e5e4efea0eec0613209dd8b7b0c9"
+        }
+      ],
+      "license": "OpenAI Whisper MIT code/model release. Conversion source is sherpa-onnx.",
+      "license_evidence": {
+        "path": "model_cards/openai_whisper_code_license.txt",
+        "url": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+        "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+        "size_bytes": 1063
+      },
+      "note": "Exact files used and precision are reported by the transcription run. Availability here does not imply that all files ran."
+    },
+    "license_evidence": {
+      "jenny_dataset": {
+        "path": "model_cards/jenny_dataset.txt",
+        "url": "https://raw.githubusercontent.com/dioco-group/jenny-tts-dataset/main/README.md",
+        "sha256": "0812e329e383c5a0559aad41df1eb6c5c3a779381357228bd5052f128ce680c4",
+        "size_bytes": 1957
+      },
+      "vits_code_license": {
+        "path": "model_cards/vits_code_license.txt",
+        "url": "https://raw.githubusercontent.com/jaywalnut310/vits/main/LICENSE",
+        "sha256": "3d8165162cef96f686f02146ac2e4ae80db5797296a99c658befa424ee64727b",
+        "size_bytes": 1069
+      },
+      "vits_model_documentation": {
+        "path": "model_cards/vits_model_documentation.txt",
+        "url": "https://raw.githubusercontent.com/jaywalnut310/vits/main/README.md",
+        "sha256": "7991c016e47737a75bed7bbbbf9de80229a8b27c4995a7d8d85ca9d8f1d55f42",
+        "size_bytes": 3664
+      },
+      "sherpa_code_license": {
+        "path": "model_cards/sherpa_code_license.txt",
+        "url": "https://raw.githubusercontent.com/k2-fsa/sherpa-onnx/master/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_bytes": 11358
+      },
+      "espeak_ng_license": {
+        "path": "model_cards/espeak_ng_license.txt",
+        "url": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/master/COPYING",
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "size_bytes": 35147
+      },
+      "openai_whisper_code_license": {
+        "path": "model_cards/openai_whisper_code_license.txt",
+        "url": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+        "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+        "size_bytes": 1063
+      }
+    },
+    "audit_limits": [
+      "No archive provides a complete machine-verifiable rights chain for training material and all generated outputs.",
+      "Model-card dataset declarations are recorded as evidence, with their precise scope.",
+      "SHA256 values pin local artifact identity. A self-computed hash alone does not verify an unpublished upstream signature or checksum.",
+      "Exact training parameter counts are unverified. ONNX initializer element counts are measured separately."
+    ],
+    "additional_asr_models": [
+      {
+        "model_name": "Whisper base.en ONNX",
+        "role": "stronger_transcription_cross_check",
+        "download_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2",
+        "github_release_tag": "asr-models",
+        "github_tag_commit_observed": "38ad05bdf8163e31275288d4e9945508d34cbf25",
+        "local_model_directory": "${PODCAST_MODEL_DIR}/sherpa-onnx-whisper-tiny.en/sherpa-onnx-whisper-base.en",
+        "archive": {
+          "filename": "base.en.tar.bz2",
+          "size_bytes": 208576005,
+          "sha256": "475bc7052ce299c007f6d5d5407ba8601f819a2867f6eecee510ed17df581542"
+        },
+        "available_model_files": [
+          {
+            "filename": "base.en-decoder.int8.onnx",
+            "size_bytes": 130669978,
+            "sha256": "f7162ad6db2dbef16cfaeaa7f945b9d7dd9c1b8d472f6aca82f2273d185e4d41"
+          },
+          {
+            "filename": "base.en-decoder.onnx",
+            "size_bytes": 196546950,
+            "sha256": "4f49d5d76f95e6f6da717e3d50e271f21fd2ecac10b7dc566ba6b14924c68792"
+          },
+          {
+            "filename": "base.en-encoder.int8.onnx",
+            "size_bytes": 29120534,
+            "sha256": "ef6b936f4c9b1d90a3b68634b60c4ed8576b26172b33c2535ec0e933c9edb823"
+          },
+          {
+            "filename": "base.en-encoder.onnx",
+            "size_bytes": 95087154,
+            "sha256": "f7eebd67fd79ede97c822439a3d88035ec26ac573db5e8a2a5dd45027e39c22c"
+          }
+        ],
+        "tokens_file": {
+          "filename": "base.en-tokens.txt",
+          "size_bytes": 835554,
+          "sha256": "306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930"
+        },
+        "license": "OpenAI Whisper MIT release. Conversion source is sherpa-onnx.",
+        "license_evidence": {
+          "path": "model_cards/openai_whisper_code_license.txt",
+          "url": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+          "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+          "size_bytes": 1063
+        },
+        "note": "Full-precision encoder and decoder were selected for the measured audit. Available int8 files are also listed, without implying they executed. The local archive was saved as base.en.tar.bz2. The official URL uses sherpa-onnx-whisper-base.en.tar.bz2. SHA256 identifies its actual bytes."
+      }
+    ]
+  },
+  "model_comparisons": [
+    {
+      "configuration": "piper_high",
+      "engine": "sherpa-onnx",
+      "speed": 0.65,
+      "sample_rate": 22050,
+      "duration_seconds": 28.070249433106575,
+      "generation_seconds": 19.371908372999997,
+      "vctk_speaker_ids": null,
+      "file_sha256": "48879acf471241920498f9ea3663366d489df07d449609944c3a6ca79fd10583",
+      "dialogue": [
+        [
+          "Alex",
+          "At sunrise, the Amazon feels like a world waking in every direction. How can one forest hold so many different lives?"
+        ],
+        [
+          "Maya",
+          "Because it is a web of relationships. Trees, rivers, fungi, and animals keep changing one another. A tiny insect can help a towering tree reproduce, while the river carries food into the flooded forest. That is what makes protecting the connections so important."
+        ]
+      ]
+    },
+    {
+      "configuration": "vctk",
+      "engine": "sherpa-onnx",
+      "speed": 0.65,
+      "sample_rate": 22050,
+      "duration_seconds": 28.270612244897958,
+      "generation_seconds": 20.860436886000116,
+      "vctk_speaker_ids": {
+        "Alex": 4,
+        "Maya": 57
+      },
+      "file_sha256": "18a93312222f72271384b38479efe9df00cc621f1e58a55e8502d5edb408c391",
+      "dialogue": [
+        [
+          "Alex",
+          "At sunrise, the Amazon feels like a world waking in every direction. How can one forest hold so many different lives?"
+        ],
+        [
+          "Maya",
+          "Because it is a web of relationships. Trees, rivers, fungi, and animals keep changing one another. A tiny insect can help a towering tree reproduce, while the river carries food into the flooded forest. That is what makes protecting the connections so important."
+        ]
+      ]
+    }
+  ]
+}

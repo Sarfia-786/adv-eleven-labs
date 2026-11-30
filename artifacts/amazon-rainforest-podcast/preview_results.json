@@ -1,0 +1,38 @@
+[
+  {
+    "speaker": "Alex",
+    "speed": 1.0,
+    "text": "Imagine waking before sunrise. The air is warm, and the forest is already alive. What makes this place so extraordinary?",
+    "duration_seconds": 6.896326530612245,
+    "generation_seconds": 4.367135805999965,
+    "real_time_factor": 0.6332553695963491,
+    "file": "previews/alex_speed_1.0.wav"
+  },
+  {
+    "speaker": "Alex",
+    "speed": 0.9,
+    "text": "Imagine waking before sunrise. The air is warm, and the forest is already alive. What makes this place so extraordinary?",
+    "duration_seconds": 7.291065759637188,
+    "generation_seconds": 4.481653206000033,
+    "real_time_factor": 0.6146773810229692,
+    "file": "previews/alex_speed_0.9.wav"
+  },
+  {
+    "speaker": "Maya",
+    "speed": 1.0,
+    "text": "Imagine waking before sunrise. The air is warm, and the forest is already alive. What makes this place so extraordinary?",
+    "duration_seconds": 7.457868480725623,
+    "generation_seconds": 4.834283923999919,
+    "real_time_factor": 0.648212547123057,
+    "file": "previews/maya_speed_1.0.wav"
+  },
+  {
+    "speaker": "Maya",
+    "speed": 0.9,
+    "text": "Imagine waking before sunrise. The air is warm, and the forest is already alive. What makes this place so extraordinary?",
+    "duration_seconds": 7.836462585034013,
+    "generation_seconds": 5.371030414000074,
+    "real_time_factor": 0.685389658371828,
+    "file": "previews/maya_speed_0.9.wav"
+  }
+]

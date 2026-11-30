@@ -1,0 +1,23 @@
+{
+  "required_files": [
+    "amazon_rainforest_clean.wav",
+    "amazon_rainforest_clean.mp3",
+    "amazon_rainforest_cinematic.wav",
+    "amazon_rainforest_cinematic.mp3",
+    "podcast_script.txt",
+    "dialogue.json",
+    "transcript.srt",
+    "chapters.json",
+    "voice_alex_preview.wav",
+    "voice_maya_preview.wav",
+    "generation_settings.json",
+    "benchmark_results.json",
+    "quality_report.md",
+    "sources.md",
+    "run_podcast.py",
+    "README.md"
+  ],
+  "all_present_and_nonempty": true,
+  "final_duration_passed": true,
+  "ordered_segments": 101
+}

@@ -1,0 +1,17 @@
+{
+  "alex": {
+    "reliable_voiced_frames": 238,
+    "median_autocorrelation_pitch_hz": 142.85714285714286,
+    "pitch_q25_hz": 117.6470588235294,
+    "pitch_q75_hz": 173.91304347826087,
+    "median_autocorrelation_confidence": 0.7643251465972825
+  },
+  "maya": {
+    "reliable_voiced_frames": 253,
+    "median_autocorrelation_pitch_hz": 200.0,
+    "pitch_q25_hz": 177.77777777777777,
+    "pitch_q75_hz": 235.2941176470588,
+    "median_autocorrelation_confidence": 0.9020958576682017
+  },
+  "method": "50ms Hann-window autocorrelation frames,20ms hop,50\u2013400Hz range, resampled internally8kHz, RMS gate0.015, normalized autocorrelation confidence>=0.55. Analytical pitch estimate with possible octave errors. Does not verify perceived naturalness or speaker identity."
+}

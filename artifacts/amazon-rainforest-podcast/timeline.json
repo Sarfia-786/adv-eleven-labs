@@ -1,0 +1,810 @@
+[
+  {
+    "id": 1,
+    "speaker": "Alex",
+    "chapter": "Cinematic introduction",
+    "text": "Imagine waking before sunrise. The air feels warm against your face. Above you, trees disappear into darkness. Somewhere beyond your hammock, a howler monkey calls, and suddenly the whole forest seems to be clearing its throat.",
+    "start": 0.0,
+    "end": 16.56231292517007
+  },
+  {
+    "id": 2,
+    "speaker": "Maya",
+    "chapter": "Cinematic introduction",
+    "text": "Then daylight starts finding the leaves. A bird answers another bird. Something rustles nearby, and you realise you have absolutely no idea what made that sound. It's a wonderful way to remember how much life exists beyond our own routines.",
+    "start": 16.86231292517007,
+    "end": 34.13074829931973
+  },
+  {
+    "id": 3,
+    "speaker": "Alex",
+    "chapter": "Cinematic introduction",
+    "text": "Welcome to Inside the Amazon, The Living Heart of Earth. I'm Alex, and joining me is Maya, our rainforest ecology expert. Maya, my morning usually begins with a kettle. This already sounds considerably more exciting.",
+    "start": 34.43074829931973,
+    "end": 50.45034013605442
+  },
+  {
+    "id": 4,
+    "speaker": "Maya",
+    "chapter": "Cinematic introduction",
+    "text": "Though I would still recommend the kettle. Curiosity is easier after tea. But yes, the Amazon changes your sense of scale. You're surrounded by living relationships, from tiny fungi inside leaves to rivers so wide they challenge your idea of a river.",
+    "start": 50.75034013605442,
+    "end": 68.85442176870748
+  },
+  {
+    "id": 5,
+    "speaker": "Alex",
+    "chapter": "Cinematic introduction",
+    "text": "Today we're travelling through that world, meeting its wildlife and its people, and asking what happens when a forest this important comes under pressure.",
+    "start": 69.15442176870748,
+    "end": 79.75092970521541
+  },
+  {
+    "id": 6,
+    "speaker": "Maya",
+    "chapter": "Cinematic introduction",
+    "text": "And looking at the possibilities for protecting it. There's real danger here, but also knowledge, determination, and a great deal worth caring about.",
+    "start": 80.05092970521542,
+    "end": 90.34571428571428
+  },
+  {
+    "id": 7,
+    "speaker": "Alex",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "Let's unfold the map. When people say the Amazon, do they mean the river, the rainforest, or an enormous patch of green in Brazil?",
+    "start": 91.09569160997732,
+    "end": 100.39972789115646
+  },
+  {
+    "id": 8,
+    "speaker": "Maya",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "Sometimes all three get mixed together. The Amazon River and its tributaries drain a huge basin. The rainforest extends across national borders, including Peru, Colombia, Bolivia, Ecuador, and Venezuela, with the largest share in Brazil. Different boundaries describe the basin and the broader Amazon region, so those terms need care.",
+    "start": 100.69972789115646,
+    "end": 125.92521541950113
+  },
+  {
+    "id": 9,
+    "speaker": "Alex",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "So it won't fit neatly inside one country's story.",
+    "start": 126.22521541950114,
+    "end": 129.8475283446712
+  },
+  {
+    "id": 10,
+    "speaker": "Maya",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "Exactly. Water arriving downstream may have travelled from the Andes. Air carries moisture between regions. Fish, birds, and people move across boundaries that look very definite on a map and much less definite from a canoe.",
+    "start": 130.1475283446712,
+    "end": 146.37496598639456
+  },
+  {
+    "id": 11,
+    "speaker": "Alex",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "And that river is extraordinary in its own right.",
+    "start": 146.67496598639457,
+    "end": 149.53102040816327
+  },
+  {
+    "id": 12,
+    "speaker": "Maya",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "By the amount of water it carries, the Amazon is the world's largest river. Think of countless streams joining tributaries, then those tributaries joining a much larger flow. What looks like one river is really an immense connected drainage system.",
+    "start": 149.83102040816325,
+    "end": 166.86580498866212
+  },
+  {
+    "id": 13,
+    "speaker": "Alex",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "What keeps the forest so wet? Is it simply lucky geography?",
+    "start": 167.16580498866213,
+    "end": 171.484716553288
+  },
+  {
+    "id": 14,
+    "speaker": "Maya",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "Warmth and incoming moisture matter, but the trees participate too. Roots draw up water, and leaves release water vapour. That moisture can contribute to clouds and rain farther along the journey. The forest helps maintain conditions that support more forest.",
+    "start": 171.78471655328798,
+    "end": 190.199410430839
+  },
+  {
+    "id": 15,
+    "speaker": "Alex",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "A landscape helping make its own weather. That's fascinating. And the importance reaches beyond the place where the rain lands.",
+    "start": 190.499410430839,
+    "end": 198.37097505668933
+  },
+  {
+    "id": 16,
+    "speaker": "Maya",
+    "chapter": "The enormous scale of the Amazon",
+    "text": "It does. Water cycles, stored carbon, remarkable biodiversity, and people's livelihoods are connected here. Those connections are a better reason to care than any single spectacular statistic.",
+    "start": 198.67097505668934,
+    "end": 212.9237641723356
+  },
+  {
+    "id": 17,
+    "speaker": "Alex",
+    "chapter": "Incredible wildlife",
+    "text": "Let's meet the neighbours. I suspect our imaginary hammock has attracted a fairly impressive guest list.",
+    "start": 213.67374149659864,
+    "end": 220.6281179138322
+  },
+  {
+    "id": 18,
+    "speaker": "Maya",
+    "chapter": "Incredible wildlife",
+    "text": "Start with a jaguar moving beside the water. Jaguars are capable swimmers, and their powerful jaws help them tackle tough prey. But actually seeing one can be difficult. A forest predator usually knows far more about your presence than you know about its.",
+    "start": 220.9281179138322,
+    "end": 238.78861678004534
+  },
+  {
+    "id": 19,
+    "speaker": "Alex",
+    "chapter": "Incredible wildlife",
+    "text": "Right. I'll try to look like a disappointing lunch. Above us, perhaps a sloth is watching with absolutely no sense of urgency.",
+    "start": 239.08861678004536,
+    "end": 247.97024943310657
+  },
+  {
+    "id": 20,
+    "speaker": "Maya",
+    "chapter": "Incredible wildlife",
+    "text": "Sloths live on a tight energy budget. Leaves are challenging food to digest, and a slow lifestyle makes ecological sense. They're also capable swimmers. The animal that looks almost motionless in a tree can be surprisingly effective in water.",
+    "start": 248.27024943310659,
+    "end": 265.32090702947846
+  },
+  {
+    "id": 21,
+    "speaker": "Alex",
+    "chapter": "Incredible wildlife",
+    "text": "Sloth swimming. Already an excellent episode. What about anacondas?",
+    "start": 265.6209070294785,
+    "end": 271.4491156462585
+  },
+  {
+    "id": 22,
+    "speaker": "Maya",
+    "chapter": "Incredible wildlife",
+    "text": "They're semi-aquatic snakes, beautifully suited to moving through wetlands. They subdue prey by constriction. They're impressive animals, but sensational stories can obscure the ordinary reality of a predator trying to feed and avoid danger.",
+    "start": 271.74911564625853,
+    "end": 288.08639455782316
+  },
+  {
+    "id": 23,
+    "speaker": "Alex",
+    "chapter": "Incredible wildlife",
+    "text": "And high above that wetland, a harpy eagle?",
+    "start": 288.3863945578231,
+    "end": 291.2540589569161
+  },
+  {
+    "id": 24,
+    "speaker": "Maya",
+    "chapter": "Incredible wildlife",
+    "text": "A remarkable forest hunter with powerful feet, taking prey that can include sloths and monkeys. Large trees provide nesting places. Protecting one striking bird means protecting the habitat and food web that make its life possible.",
+    "start": 291.5540589569161,
+    "end": 308.7520634920635
+  },
+  {
+    "id": 25,
+    "speaker": "Alex",
+    "chapter": "Incredible wildlife",
+    "text": "The tiny creatures deserve their moment too. Those brilliant little poison frogs look as if someone forgot the camouflage instructions.",
+    "start": 309.0520634920635,
+    "end": 317.73632653061225
+  },
+  {
+    "id": 26,
+    "speaker": "Maya",
+    "chapter": "Incredible wildlife",
+    "text": "Bright colours can warn predators. In many poison frogs, defensive chemicals come from their diet. It shows how an animal's protection can depend on other creatures you might never notice.",
+    "start": 318.03632653061226,
+    "end": 331.1347845804989
+  },
+  {
+    "id": 27,
+    "speaker": "Alex",
+    "chapter": "Incredible wildlife",
+    "text": "We also promised pink river dolphins and piranhas. One sounds magical. The other has a public relations problem.",
+    "start": 331.43478458049884,
+    "end": 339.67786848072564
+  },
+  {
+    "id": 28,
+    "speaker": "Maya",
+    "chapter": "Incredible wildlife",
+    "text": "River dolphins navigate complicated freshwater habitats. And piranhas have varied diets and behaviour across species. The movie image of constant feeding frenzies is a poor guide to their lives.",
+    "start": 339.97786848072565,
+    "end": 354.53700680272107
+  },
+  {
+    "id": 29,
+    "speaker": "Alex",
+    "chapter": "Incredible wildlife",
+    "text": "Last guest, the leafcutter ant. Carrying a leaf several times larger than its head. Honestly, that looks like my inbox.",
+    "start": 354.8370068027211,
+    "end": 362.7640816326531
+  },
+  {
+    "id": 30,
+    "speaker": "Maya",
+    "chapter": "Incredible wildlife",
+    "text": "Those leaves help feed a cultivated fungus, which feeds the colony. These ants are farmers. Tiny workers, a living crop, and a sophisticated relationship beneath our feet.",
+    "start": 363.0640816326531,
+    "end": 376.1621315192744
+  },
+  {
+    "id": 31,
+    "speaker": "Alex",
+    "chapter": "The secret life of rainforest trees",
+    "text": "We've been looking at animals, but most of what surrounds us is green. How does a rainforest organise all that plant life?",
+    "start": 376.9121088435374,
+    "end": 384.87655328798184
+  },
+  {
+    "id": 32,
+    "speaker": "Maya",
+    "chapter": "The secret life of rainforest trees",
+    "text": "Imagine layers of opportunity. Some very tall trees rise above the canopy. Beneath them are smaller trees and shrubs adapted to shade. Down on the forest floor, seedlings may wait for a fallen tree to open a window of light.",
+    "start": 385.17655328798185,
+    "end": 400.9670294784581
+  },
+  {
+    "id": 33,
+    "speaker": "Alex",
+    "chapter": "The secret life of rainforest trees",
+    "text": "A window that might suddenly change the whole neighbourhood.",
+    "start": 401.267029478458,
+    "end": 404.5526530612245
+  },
+  {
+    "id": 34,
+    "speaker": "Maya",
+    "chapter": "The secret life of rainforest trees",
+    "text": "Precisely. Light is precious. A gap can change temperature, humidity, and which plants grow well. The forest is continually renewing itself through growth, death, decomposition, and competition.",
+    "start": 404.8526530612245,
+    "end": 418.6358276643991
+  },
+  {
+    "id": 35,
+    "speaker": "Alex",
+    "chapter": "The secret life of rainforest trees",
+    "text": "I've heard trees talk through an underground internet. Is that a fair description?",
+    "start": 418.9358276643991,
+    "end": 423.8352380952381
+  },
+  {
+    "id": 36,
+    "speaker": "Maya",
+    "chapter": "The secret life of rainforest trees",
+    "text": "It's an appealing image, but it can outrun the evidence. Fungi form relationships with roots, and plants respond to chemical signals. Connections and exchanges occur, but claims about trees deliberately sharing messages or nurturing one another require careful testing. They aren't little humans underground.",
+    "start": 424.1352380952381,
+    "end": 445.56580498866214
+  },
+  {
+    "id": 37,
+    "speaker": "Alex",
+    "chapter": "The secret life of rainforest trees",
+    "text": "The real biology is interesting enough without giving the trees group chats.",
+    "start": 445.86580498866215,
+    "end": 451.41537414965984
+  },
+  {
+    "id": 38,
+    "speaker": "Maya",
+    "chapter": "The secret life of rainforest trees",
+    "text": "Much more interesting. Photosynthesis uses sunlight to turn carbon dioxide and water into sugars, releasing oxygen. Those sugars support growth and much of the food web. Fungi and other decomposers then help return nutrients from dead material to living systems.",
+    "start": 451.71537414965985,
+    "end": 471.04580498866216
+  },
+  {
+    "id": 39,
+    "speaker": "Alex",
+    "chapter": "The secret life of rainforest trees",
+    "text": "So even a fallen leaf is still part of the action.",
+    "start": 471.3458049886621,
+    "end": 475.13065759637186
+  },
+  {
+    "id": 40,
+    "speaker": "Maya",
+    "chapter": "The secret life of rainforest trees",
+    "text": "Absolutely. And many tropical forest soils are relatively nutrient poor. A great deal of nutrient cycling happens through living organisms and decomposing material near the surface. The lush canopy doesn't mean you can clear the trees and expect endlessly fertile farmland.",
+    "start": 475.4306575963719,
+    "end": 495.7821768707483
+  },
+  {
+    "id": 41,
+    "speaker": "Alex",
+    "chapter": "A journey along the Amazon River",
+    "text": "Let's take that canoe. I can hear water against the side, and the trees seem to be standing directly in the river.",
+    "start": 496.53215419501134,
+    "end": 503.50975056689344
+  },
+  {
+    "id": 42,
+    "speaker": "Maya",
+    "chapter": "A journey along the Amazon River",
+    "text": "In seasonally flooded forests, they may be. River levels rise and fall, transforming the landscape. Places that are dry ground in one season become aquatic habitat in another. That flood pulse shapes how plants, animals, and people live.",
+    "start": 503.8097505668934,
+    "end": 521.5530158730159
+  },
+  {
+    "id": 43,
+    "speaker": "Alex",
+    "chapter": "A journey along the Amazon River",
+    "text": "So our footpath could become a fish route.",
+    "start": 521.8530158730159,
+    "end": 524.9760997732426
+  },
+  {
+    "id": 44,
+    "speaker": "Maya",
+    "chapter": "A journey along the Amazon River",
+    "text": "Yes. Some fish move into flooded forests to feed on fruit and seeds. Some of those seeds can be dispersed by fish. It's a lovely reminder that a tree's relationships don't stop at the waterline.",
+    "start": 525.2760997732427,
+    "end": 539.9150566893424
+  },
+  {
+    "id": 45,
+    "speaker": "Alex",
+    "chapter": "A journey along the Amazon River",
+    "text": "A fish helping plant a forest. I would never have guessed that.",
+    "start": 540.2150566893424,
+    "end": 544.3714285714286
+  },
+  {
+    "id": 46,
+    "speaker": "Maya",
+    "chapter": "A journey along the Amazon River",
+    "text": "And water carries sediment and nutrients, connects habitats, and creates opportunities for breeding and feeding. Different rivers also have different chemistry and appearance. Muddy water from one tributary and darker water from another can tell different stories about the landscapes upstream.",
+    "start": 544.6714285714286,
+    "end": 564.435873015873
+  },
+  {
+    "id": 47,
+    "speaker": "Alex",
+    "chapter": "A journey along the Amazon River",
+    "text": "What happens when those seasonal rhythms change?",
+    "start": 564.735873015873,
+    "end": 567.6848072562358
+  },
+  {
+    "id": 48,
+    "speaker": "Maya",
+    "chapter": "A journey along the Amazon River",
+    "text": "Unusually severe droughts or floods can create serious problems for communities and wildlife. Navigation, drinking water, fishing, and access to services can all be affected. The river is a transport route and a source of food, as well as a habitat.",
+    "start": 567.9848072562359,
+    "end": 586.4012698412698
+  },
+  {
+    "id": 49,
+    "speaker": "Alex",
+    "chapter": "A journey along the Amazon River",
+    "text": "That's easy to miss when we admire a satellite photograph. Beautiful curves of blue represent somebody's daily journey.",
+    "start": 586.7012698412699,
+    "end": 595.0140136054422
+  },
+  {
+    "id": 50,
+    "speaker": "Maya",
+    "chapter": "A journey along the Amazon River",
+    "text": "Exactly. And the health of the river depends partly on what happens across its catchment. A decision made far upstream can travel downstream in the water.",
+    "start": 595.3140136054421,
+    "end": 605.9021768707483
+  },
+  {
+    "id": 51,
+    "speaker": "Alex",
+    "chapter": "Indigenous communities",
+    "text": "We should talk about the people who know these journeys intimately. The Amazon is sometimes described as untouched wilderness. That leaves a lot out.",
+    "start": 606.6521541950113,
+    "end": 616.0330158730159
+  },
+  {
+    "id": 52,
+    "speaker": "Maya",
+    "chapter": "Indigenous communities",
+    "text": "It leaves people out. Indigenous peoples have lived in and shaped Amazonian landscapes over thousands of years. There are many distinct communities, languages, histories, and ways of understanding the forest. We should resist turning that diversity into a single romantic story.",
+    "start": 616.3330158730158,
+    "end": 636.5970975056689
+  },
+  {
+    "id": 53,
+    "speaker": "Alex",
+    "chapter": "Indigenous communities",
+    "text": "What does that knowledge look like in practice?",
+    "start": 636.897097505669,
+    "end": 639.5325623582767
+  },
+  {
+    "id": 54,
+    "speaker": "Maya",
+    "chapter": "Indigenous communities",
+    "text": "It might involve recognising seasonal changes, managing useful plants, knowing fish movements, or reading signs that a visiting researcher would overlook. Some practices have sustained forests over long periods. Others vary with place and circumstance, as human practices do everywhere.",
+    "start": 639.8325623582766,
+    "end": 661.6735147392291
+  },
+  {
+    "id": 55,
+    "speaker": "Alex",
+    "chapter": "Indigenous communities",
+    "text": "And working with communities means more than arriving with a clipboard and asking questions.",
+    "start": 661.973514739229,
+    "end": 667.6972335600907
+  },
+  {
+    "id": 56,
+    "speaker": "Maya",
+    "chapter": "Indigenous communities",
+    "text": "Much more. It means consent, fair partnerships, respect for knowledge, and meaningful control over decisions. Land rights matter because communities need the ability to defend their territories against illegal intrusion and violence. Conservation must take people's safety and self-determination seriously.",
+    "start": 667.9972335600906,
+    "end": 691.2533333333333
+  },
+  {
+    "id": 57,
+    "speaker": "Alex",
+    "chapter": "Indigenous communities",
+    "text": "That sounds both practical and deeply personal.",
+    "start": 691.5533333333333,
+    "end": 694.629977324263
+  },
+  {
+    "id": 58,
+    "speaker": "Maya",
+    "chapter": "Indigenous communities",
+    "text": "It is. A forest can hold food, medicine, family history, spiritual meaning, and a future for children. Losing access to it isn't simply losing scenery. Indigenous organisations are also using contemporary tools, including mapping and monitoring, alongside their own knowledge.",
+    "start": 694.9299773242631,
+    "end": 717.2780498866213
+  },
+  {
+    "id": 59,
+    "speaker": "Alex",
+    "chapter": "Indigenous communities",
+    "text": "So tradition and technology can work together.",
+    "start": 717.5780498866213,
+    "end": 721.2351927437642
+  },
+  {
+    "id": 60,
+    "speaker": "Maya",
+    "chapter": "Indigenous communities",
+    "text": "Of course. People should be free to choose the tools that help them. Respect means listening to living communities with their own ambitions, and recognising their leadership in protecting the places they call home.",
+    "start": 721.5351927437641,
+    "end": 735.0081179138322
+  },
+  {
+    "id": 61,
+    "speaker": "Alex",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "There must still be things here that surprise even someone who studies forests for a living.",
+    "start": 735.7580952380953,
+    "end": 742.0042630385487
+  },
+  {
+    "id": 62,
+    "speaker": "Maya",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "Constantly. Researchers continue describing species and discovering ecological relationships. But undiscovered doesn't mean unimportant until a scientist gives something a name. An organism already has a place in the system, whether we've catalogued it or not.",
+    "start": 742.3042630385487,
+    "end": 761.080589569161
+  },
+  {
+    "id": 63,
+    "speaker": "Alex",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "And some discoveries change how we understand the human past.",
+    "start": 761.380589569161,
+    "end": 765.885260770975
+  },
+  {
+    "id": 64,
+    "speaker": "Maya",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "Laser mapping from aircraft can help reveal earthworks beneath forest cover. Archaeological studies have documented settlements, raised structures, and managed landscapes in parts of Amazonia. That challenges the old assumption that the whole region was sparsely inhabited and scarcely altered before European colonisation.",
+    "start": 766.1852607709751,
+    "end": 789.0952380952381
+  },
+  {
+    "id": 65,
+    "speaker": "Alex",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "Does that mean every patch of forest hides a lost city?",
+    "start": 789.3952380952381,
+    "end": 793.3774603174603
+  },
+  {
+    "id": 66,
+    "speaker": "Maya",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "No. Findings in one area shouldn't be stretched across the entire Amazon. The evidence reveals varied histories. It asks us to look more carefully, and to recognise the knowledge of people already living in these landscapes.",
+    "start": 793.6774603174604,
+    "end": 809.3622675736962
+  },
+  {
+    "id": 67,
+    "speaker": "Alex",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "What about medicinal plants? That's another subject surrounded by extraordinary promises.",
+    "start": 809.6622675736961,
+    "end": 815.5485260770974
+  },
+  {
+    "id": 68,
+    "speaker": "Maya",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "Plants produce chemicals that can be valuable to research. Traditional knowledge can help guide questions, but a promising substance still needs rigorous testing for safety and effectiveness. Natural doesn't automatically mean safe, and benefits from research should be shared fairly with knowledge holders.",
+    "start": 815.8485260770975,
+    "end": 836.9770975056689
+  },
+  {
+    "id": 69,
+    "speaker": "Alex",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "So wonder and scepticism can sit in the same canoe.",
+    "start": 837.277097505669,
+    "end": 841.4450793650793
+  },
+  {
+    "id": 70,
+    "speaker": "Maya",
+    "chapter": "Mysteries and scientific discoveries",
+    "text": "They belong together. Wonder gets us asking questions. Careful evidence helps us answer them honestly. And preserving biodiversity protects relationships and possibilities we may not yet understand.",
+    "start": 841.7450793650794,
+    "end": 857.3286167800453
+  },
+  {
+    "id": 71,
+    "speaker": "Alex",
+    "chapter": "Deforestation and climate change",
+    "text": "We've described such a rich world. It's hard to turn toward destruction, but we need to. What puts the forest under the greatest pressure?",
+    "start": 858.0785941043084,
+    "end": 865.9587755102041
+  },
+  {
+    "id": 72,
+    "speaker": "Maya",
+    "chapter": "Deforestation and climate change",
+    "text": "Clearing for agriculture and cattle pasture is a major driver in many areas. Logging, roads, mining, and land grabbing can add pressure. Fire is often used in land clearing, and drought can make damaged forests more vulnerable to burning.",
+    "start": 866.258775510204,
+    "end": 883.4519274376418
+  },
+  {
+    "id": 73,
+    "speaker": "Alex",
+    "chapter": "Deforestation and climate change",
+    "text": "And a standing forest stores carbon. Cutting and burning it changes that balance.",
+    "start": 883.7519274376417,
+    "end": 889.4292063492063
+  },
+  {
+    "id": 74,
+    "speaker": "Maya",
+    "chapter": "Deforestation and climate change",
+    "text": "Yes. Carbon is held in vegetation and soils. Clearing can release some of it and reduce future storage. At the same time, warming and changes in rainfall put additional stress on the forest. These pressures can reinforce each other.",
+    "start": 889.7292063492064,
+    "end": 907.7848072562358
+  },
+  {
+    "id": 75,
+    "speaker": "Alex",
+    "chapter": "Deforestation and climate change",
+    "text": "Before we go further, there's a claim we should correct. Does the Amazon really provide twenty percent of the oxygen we breathe?",
+    "start": 908.0848072562359,
+    "end": 916.2001814058957
+  },
+  {
+    "id": 76,
+    "speaker": "Maya",
+    "chapter": "Deforestation and climate change",
+    "text": "That slogan is misleading. Trees release oxygen through photosynthesis, but plants, animals, microbes, and decomposition also consume oxygen. Gross oxygen production isn't the same as a net addition to the atmosphere. The Amazon matters profoundly for biodiversity, carbon, water, and people. Its protection doesn't depend on that oxygen claim.",
+    "start": 916.5001814058957,
+    "end": 943.9990476190476
+  },
+  {
+    "id": 77,
+    "speaker": "Alex",
+    "chapter": "Deforestation and climate change",
+    "text": "What do scientists mean when they warn about a tipping point?",
+    "start": 944.2990476190477,
+    "end": 948.4786394557823
+  },
+  {
+    "id": 78,
+    "speaker": "Maya",
+    "chapter": "Deforestation and climate change",
+    "text": "They mean pressures could push parts of the forest into a different ecological state, with losses that become difficult to reverse. The risks vary across the region, and the thresholds and timing remain uncertain. We shouldn't pretend there is one precise countdown clock.",
+    "start": 948.7786394557824,
+    "end": 966.32589569161
+  },
+  {
+    "id": 79,
+    "speaker": "Alex",
+    "chapter": "Deforestation and climate change",
+    "text": "Uncertainty about the exact threshold still leaves a reason to act.",
+    "start": 966.62589569161,
+    "end": 971.6646258503401
+  },
+  {
+    "id": 80,
+    "speaker": "Maya",
+    "chapter": "Deforestation and climate change",
+    "text": "A very strong one. Reducing clearing, limiting warming, and protecting resilience give the forest a better chance. Waiting for perfect certainty would leave fewer options.",
+    "start": 971.9646258503401,
+    "end": 983.9911111111111
+  },
+  {
+    "id": 81,
+    "speaker": "Alex",
+    "chapter": "Conservation and hope",
+    "text": "Let's talk about those options. Where does hope become something practical?",
+    "start": 984.7410884353742,
+    "end": 989.0716099773242
+  },
+  {
+    "id": 82,
+    "speaker": "Maya",
+    "chapter": "Conservation and hope",
+    "text": "Start with keeping existing forests standing. Protecting intact habitat preserves complex relationships that restoration may take a very long time to recover. Well-supported protected areas and secure Indigenous territories can be important parts of that work.",
+    "start": 989.3716099773243,
+    "end": 1009.1161904761905
+  },
+  {
+    "id": 83,
+    "speaker": "Alex",
+    "chapter": "Conservation and hope",
+    "text": "And protection has to mean more than drawing a boundary.",
+    "start": 1009.4161904761904,
+    "end": 1013.0617233560091
+  },
+  {
+    "id": 84,
+    "speaker": "Maya",
+    "chapter": "Conservation and hope",
+    "text": "Exactly. It needs enforcement, resources, accountable institutions, and participation by the people affected. Communities defending forests need support and safety. People also need workable livelihoods, so conservation should address the pressures that make destruction profitable.",
+    "start": 1013.3617233560091,
+    "end": 1034.1667120181405
+  },
+  {
+    "id": 85,
+    "speaker": "Alex",
+    "chapter": "Conservation and hope",
+    "text": "Where can satellites help?",
+    "start": 1034.4667120181407,
+    "end": 1036.2492517006804
+  },
+  {
+    "id": 86,
+    "speaker": "Maya",
+    "chapter": "Conservation and hope",
+    "text": "They can detect changes in forest cover, fires, and other warning signs across enormous areas. Alerts can guide investigation. But a satellite can't enforce the law or resolve a land dispute. Information becomes effective when people and institutions can respond.",
+    "start": 1036.5492517006803,
+    "end": 1056.819410430839
+  },
+  {
+    "id": 87,
+    "speaker": "Alex",
+    "chapter": "Conservation and hope",
+    "text": "What about the places that have already been damaged?",
+    "start": 1057.119410430839,
+    "end": 1060.227619047619
+  },
+  {
+    "id": 88,
+    "speaker": "Maya",
+    "chapter": "Conservation and hope",
+    "text": "Restoration can involve allowing natural regrowth, assisting recovery, or planting a suitable mixture of native species. The right approach depends on the site. A diverse recovering forest and a plantation of one species have different ecological value. Counting seedlings alone tells us very little about lasting success.",
+    "start": 1060.527619047619,
+    "end": 1085.6589569160997
+  },
+  {
+    "id": 89,
+    "speaker": "Alex",
+    "chapter": "Conservation and hope",
+    "text": "So we need to ask what survives, what returns, and who benefits.",
+    "start": 1085.9589569160999,
+    "end": 1090.7933333333333
+  },
+  {
+    "id": 90,
+    "speaker": "Maya",
+    "chapter": "Conservation and hope",
+    "text": "Yes. Connecting habitat, restoring river margins, and reducing further disturbance can all help. There are also roles for better land-use planning and stronger scrutiny of supply chains linked to forest loss.",
+    "start": 1091.0933333333332,
+    "end": 1106.7978231292518
+  },
+  {
+    "id": 91,
+    "speaker": "Alex",
+    "chapter": "Conservation and hope",
+    "text": "For listeners far away, what is a good first step?",
+    "start": 1107.0978231292518,
+    "end": 1110.1873922902494
+  },
+  {
+    "id": 92,
+    "speaker": "Maya",
+    "chapter": "Conservation and hope",
+    "text": "Support credible organisations with transparent results and local leadership. Ask companies and public representatives how they address deforestation. Be cautious of easy promises that one purchase solves everything. Individual choices matter most when they contribute to sustained collective change.",
+    "start": 1110.4873922902495,
+    "end": 1131.7214512471655
+  },
+  {
+    "id": 93,
+    "speaker": "Alex",
+    "chapter": "Conservation and hope",
+    "text": "Less grand gesture, more consistent attention.",
+    "start": 1132.0214512471655,
+    "end": 1135.2141950113378
+  },
+  {
+    "id": 94,
+    "speaker": "Maya",
+    "chapter": "Conservation and hope",
+    "text": "Exactly. Hope grows when people can point to something protected, a right respected, a damaged place recovering, or a harmful practice actually changing.",
+    "start": 1135.514195011338,
+    "end": 1147.0783219954649
+  },
+  {
+    "id": 95,
+    "speaker": "Alex",
+    "chapter": "Emotional conclusion",
+    "text": "Let's return to that sunrise. The howler monkeys have finished their opening announcement. Light is moving across the canopy, and our canoe is waiting at the bank. After everything we've discussed, what stays with you?",
+    "start": 1147.8282993197279,
+    "end": 1160.3696145124716
+  },
+  {
+    "id": 96,
+    "speaker": "Maya",
+    "chapter": "Emotional conclusion",
+    "text": "The connections. A fish carrying a seed. A fungus helping a root. A child learning a river from a grandparent. The forest is full of relationships, and protecting it means giving those relationships room to continue.",
+    "start": 1160.6696145124718,
+    "end": 1177.7063945578232
+  },
+  {
+    "id": 97,
+    "speaker": "Alex",
+    "chapter": "Emotional conclusion",
+    "text": "I keep thinking about how easily we reduce a place to one image. A green shape on a screen. But we've met hunters, farmers, swimmers, scientists, and communities defending home. Even the ants had an entire agricultural system to explain.",
+    "start": 1178.0063945578231,
+    "end": 1195.3749206349207
+  },
+  {
+    "id": 98,
+    "speaker": "Maya",
+    "chapter": "Emotional conclusion",
+    "text": "And we barely began. That's part of the invitation. Keep learning, listen to people who know the place, and let concern become something you sustain. Future generations deserve more than photographs of what we were fortunate enough to inherit.",
+    "start": 1195.6749206349207,
+    "end": 1211.3198639455782
+  },
+  {
+    "id": 99,
+    "speaker": "Alex",
+    "chapter": "Emotional conclusion",
+    "text": "The Amazon's future is being shaped by decisions made now, both nearby and far away. We can take those decisions seriously while still making room for wonder.",
+    "start": 1211.6198639455781,
+    "end": 1223.0068480725624
+  },
+  {
+    "id": 100,
+    "speaker": "Maya",
+    "chapter": "Emotional conclusion",
+    "text": "Especially wonder. Caring for a living world begins with noticing that it's alive.",
+    "start": 1223.3068480725624,
+    "end": 1229.2436734693877
+  },
+  {
+    "id": 101,
+    "speaker": "Alex",
+    "chapter": "Emotional conclusion",
+    "text": "Maya, thank you. And thank you for joining us for Inside the Amazon, The Living Heart of Earth. Wherever you are, take a moment to listen. There's a world around you, and you're part of its story.",
+    "start": 1229.5436734693878,
+    "end": 1240.8039455782314
+  }
+]

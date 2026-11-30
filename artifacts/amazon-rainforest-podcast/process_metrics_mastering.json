@@ -1,0 +1,8 @@
+{
+  "wall_seconds": 355.076805358,
+  "peak_summed_process_tree_rss_bytes": 2504679424,
+  "rss_sampling_interval_seconds": 0.25,
+  "cpu_seconds_including_ffmpeg": 373.68588,
+  "exit_code": 0,
+  "memory_method": "Sampled sum of resident set sizes for mastering Python process and active ffmpeg children; shared pages may be counted repeatedly"
+}

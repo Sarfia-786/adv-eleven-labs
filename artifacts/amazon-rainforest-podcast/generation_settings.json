@@ -1,0 +1,74 @@
+{
+  "title": "Inside the Amazon: The Living Heart of Earth",
+  "repository": "https://github.com/Sarfia-786/adv-eleven-labs",
+  "repository_commit": "fcd54f246fd4b1588768b80acb6675325ab56c3a",
+  "engine": "sherpa-onnx through services.tts_backend.SherpaOnnxBackend",
+  "pipeline": [
+    "services.audiobook.synthesize_chapter",
+    "services.longform_render.SegmentCache",
+    "services.model_acceptance.ensure_engine_accepted",
+    "services.watermark.mark_synthetic"
+  ],
+  "voices": {
+    "Alex": {
+      "preset": "Piper Ryan high",
+      "language": "US English",
+      "gender": "male",
+      "speaker_id": 0,
+      "license_card": "RyanSpeech dataset CC BY-NC-SA 4.0",
+      "role": "fictional podcast host"
+    },
+    "Maya": {
+      "preset": "Piper Cori high",
+      "language": "UK English",
+      "gender": "female",
+      "speaker_id": 0,
+      "license_card": "LibriVox public-domain source recordings",
+      "role": "fictional rainforest expert"
+    }
+  },
+  "evaluation_scope": "Noncommercial local evaluation of repository speech generation",
+  "native_sample_rate": 22050,
+  "raw_format": "mono float32 WAV",
+  "inference_precision": "float32 ONNX weights",
+  "speed": 0.67,
+  "speaking_rate_reason": "Ten-turn real-inference calibration at speed0.78 predicted1218s at0.67 including natural turn gaps",
+  "turn_gap_seconds": 0.3,
+  "chapter_gap_seconds": 0.75,
+  "chunk_crossfade_ms": 30,
+  "trim_edges": true,
+  "seed": "The selected repository adapter exposes no generation seed; preset identity stays fixed",
+  "voice_design": "Unsupported by selected engine; licensed presets used",
+  "expressive_controls": "Punctuation and natural text phrasing in episode; real pause/slow/emphasis/pronunciation tests in feature_tests",
+  "unsupported_controls": [
+    "neural laughter",
+    "audible sigh direction",
+    "whisper direction",
+    "emotion instruction",
+    "voice design",
+    "seed control"
+  ],
+  "provenance": "All produced speech routes through mark_synthetic with existing settings. AudioSeal download currently blocked by HTTP403; repository passes original through on this failure. Export metadata labels synthetic voices.",
+  "mastering": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "wav": "PCM24",
+    "mp3": "192kbit/s",
+    "target_lufs": -16,
+    "true_peak_ceiling_dbtp": -1,
+    "procedural_ambience_seed": 729104,
+    "speaker_balancing": "Constant per-speaker gain from measured EBU R128 loudness; raw native audio untouched",
+    "tempo_ratio": 1.0340032879818595,
+    "actual_duration_seconds": 1200.0016875
+  },
+  "resampling_note": "48kHz export does not increase native22.05kHz model fidelity",
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "cpu": "AMD EPYC9V74 virtual CPUs",
+    "logical_cpus": 5,
+    "gpu": "No GPU exposed",
+    "ram_bytes": 35743748096
+  },
+  "external_tts_services_used": false,
+  "word_count": 2638
+}

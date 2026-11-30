@@ -1,0 +1,39 @@
+{
+  "deliberate_interruption_exercised": true,
+  "resume_cache_hits": 1,
+  "repeat_cache_hits": 4,
+  "cached_repeat_max_absolute_difference": 3.051571547985077e-05,
+  "duration_seconds": 3.8046258503401362,
+  "parsed_spans": [
+    {
+      "voice_id": "Alex",
+      "text": "Listen to the",
+      "pause_ms_after": 0,
+      "speed": null,
+      "join": "continue"
+    },
+    {
+      "voice_id": "Alex",
+      "text": "living forest",
+      "pause_ms_after": 0,
+      "speed": 0.85,
+      "join": "continue"
+    },
+    {
+      "voice_id": "Alex",
+      "text": ".",
+      "pause_ms_after": 500,
+      "speed": null
+    },
+    {
+      "voice_id": "Maya",
+      "text": "Every tree matters.",
+      "pause_ms_after": 0,
+      "speed": 0.92
+    }
+  ],
+  "pause_speed_emphasis_parser_executed": true,
+  "pronunciation_override_executed": true,
+  "pronunciation_input": "The [[Rio Negro|Rio Nehgro]] is a dark-water river in the Amazon basin.",
+  "emotion_laughter_sigh_whisper_voice_design_seed": "unsupported by selected adapter"
+}

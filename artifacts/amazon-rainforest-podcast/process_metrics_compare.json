@@ -1,0 +1,9 @@
+{
+  "wall_seconds": 43.4758564629999,
+  "cpu_seconds": 43.370000000000005,
+  "average_process_cpu_percent": 99.75651667014316,
+  "peak_process_rss_bytes": 1378889728,
+  "rss_sampling_interval_seconds": 0.25,
+  "gpu": null,
+  "vram_bytes": null
+}

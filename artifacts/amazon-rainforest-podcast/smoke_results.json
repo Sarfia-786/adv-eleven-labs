@@ -1,0 +1,12 @@
+{
+  "engine": "sherpa-onnx",
+  "model": "VITS VCTK fp32",
+  "sample_rate": 22050,
+  "speaker_id": 54,
+  "text": "Imagine waking up just before sunrise. The air is warm, and somewhere in the darkness, a howler monkey begins to call.",
+  "audio_seconds": 6.292607709750567,
+  "wall_seconds_including_load": 6.067994885999951,
+  "sample_peak": 0.4615854024887085,
+  "source": "Observed successful initial real inference command",
+  "real_time_factor": 0.9643052873926063
+}

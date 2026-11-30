@@ -1,0 +1,45 @@
+[
+  {
+    "configuration": "piper_high",
+    "engine": "sherpa-onnx",
+    "speed": 0.65,
+    "sample_rate": 22050,
+    "duration_seconds": 28.070249433106575,
+    "generation_seconds": 19.371908372999997,
+    "vctk_speaker_ids": null,
+    "file_sha256": "48879acf471241920498f9ea3663366d489df07d449609944c3a6ca79fd10583",
+    "dialogue": [
+      [
+        "Alex",
+        "At sunrise, the Amazon feels like a world waking in every direction. How can one forest hold so many different lives?"
+      ],
+      [
+        "Maya",
+        "Because it is a web of relationships. Trees, rivers, fungi, and animals keep changing one another. A tiny insect can help a towering tree reproduce, while the river carries food into the flooded forest. That is what makes protecting the connections so important."
+      ]
+    ]
+  },
+  {
+    "configuration": "vctk",
+    "engine": "sherpa-onnx",
+    "speed": 0.65,
+    "sample_rate": 22050,
+    "duration_seconds": 28.270612244897958,
+    "generation_seconds": 20.860436886000116,
+    "vctk_speaker_ids": {
+      "Alex": 4,
+      "Maya": 57
+    },
+    "file_sha256": "18a93312222f72271384b38479efe9df00cc621f1e58a55e8502d5edb408c391",
+    "dialogue": [
+      [
+        "Alex",
+        "At sunrise, the Amazon feels like a world waking in every direction. How can one forest hold so many different lives?"
+      ],
+      [
+        "Maya",
+        "Because it is a web of relationships. Trees, rivers, fungi, and animals keep changing one another. A tiny insect can help a towering tree reproduce, while the river carries food into the flooded forest. That is what makes protecting the connections so important."
+      ]
+    ]
+  }
+]

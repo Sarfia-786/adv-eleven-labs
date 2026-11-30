@@ -1,0 +1,56 @@
+{
+  "title": "Inside the Amazon: The Living Heart of Earth",
+  "timing_basis": "measured turn boundaries after tempo adjustment",
+  "chapters": [
+    {
+      "title": "Cinematic introduction",
+      "start_seconds": 0.0,
+      "end_seconds": 88.1000018750187
+    },
+    {
+      "title": "The enormous scale of the Amazon",
+      "start_seconds": 88.1000018750187,
+      "end_seconds": 206.64706193888557
+    },
+    {
+      "title": "Incredible wildlife",
+      "start_seconds": 206.64706193888557,
+      "end_seconds": 364.51732138993924
+    },
+    {
+      "title": "The secret life of rainforest trees",
+      "start_seconds": 364.51732138993924,
+      "end_seconds": 480.2036511548525
+    },
+    {
+      "title": "A journey along the Amazon River",
+      "start_seconds": 480.2036511548525,
+      "end_seconds": 586.7023453852445
+    },
+    {
+      "title": "Indigenous communities",
+      "start_seconds": 586.7023453852445,
+      "end_seconds": 711.5626263376092
+    },
+    {
+      "title": "Mysteries and scientific discoveries",
+      "start_seconds": 711.5626263376092,
+      "end_seconds": 829.8606049687556
+    },
+    {
+      "title": "Deforestation and climate change",
+      "start_seconds": 829.8606049687556,
+      "end_seconds": 952.3577921665666
+    },
+    {
+      "title": "Conservation and hope",
+      "start_seconds": 952.3577921665666,
+      "end_seconds": 1110.081865948443
+    },
+    {
+      "title": "Emotional conclusion",
+      "start_seconds": 1110.081865948443,
+      "end_seconds": 1200.0016875
+    }
+  ]
+}

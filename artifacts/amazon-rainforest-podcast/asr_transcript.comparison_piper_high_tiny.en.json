@@ -1,0 +1,65 @@
+{
+  "status": "complete",
+  "model": "OpenAI Whisper tiny.en, sherpa-onnx float32 ONNX conversion",
+  "model_source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-tiny.en.tar.bz2",
+  "model_license": "MIT (Whisper)",
+  "model_signature": "{\"decoder\": \"54d5a5fd2a757175aeb70a837a8404fc9c31b659610724694f5a0e2c51715f94\", \"encoder\": \"dc7de696432d97a3d64387800b230ac69d18e5e4efea0eec0613209dd8b7b0c9\", \"tokens\": \"306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930\"}",
+  "model_sha256": {
+    "encoder": "dc7de696432d97a3d64387800b230ac69d18e5e4efea0eec0613209dd8b7b0c9",
+    "decoder": "54d5a5fd2a757175aeb70a837a8404fc9c31b659610724694f5a0e2c51715f94",
+    "tokens": "306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930"
+  },
+  "runtime_version": "1.13.6",
+  "provider": "cpu",
+  "threads": 2,
+  "expected_turns": 1,
+  "evaluated_turns": 1,
+  "cached_turns_this_run": 0,
+  "reference_words": 64,
+  "errors": 2,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "word_error_rate": 0.03125,
+  "word_accuracy_one_minus_wer": 0.96875,
+  "audio_seconds_evaluated": 28.070249433106575,
+  "decode_seconds_total": 2.006944744000066,
+  "model_load_seconds_this_run": 0.48203893799995967,
+  "wall_seconds_this_run": 2.4969180069999766,
+  "cpu_seconds_this_run": 4.119738631,
+  "peak_process_ram_bytes": 464740352,
+  "asr_unexpected_adjacent_repetitions": [],
+  "normalization": "Lowercase, accents/punctuation removed, apostrophes removed within words, digits expanded with num2words, hyphens split. Levenshtein word alignment, deterministic substitution/deletion/insertion tie order.",
+  "limitations": "Whisper tiny.en errors include recognition mistakes. WER measures this model's agreement with the reference and cannot establish naturalness, speaker identity, pronunciation correctness, or perceived quality. No subjective listening score was measured.",
+  "turns": [
+    {
+      "id": "single",
+      "speaker": null,
+      "file": "engine_comparisons/piper_high.wav",
+      "audio_sha256": "48879acf471241920498f9ea3663366d489df07d449609944c3a6ca79fd10583",
+      "reference": "At sunrise, the Amazon feels like a world waking in every direction. How can one forest hold so many different lives? Because it is a web of relationships. Trees, rivers, fungi, and animals keep changing one another. A tiny insect can help a towering tree reproduce, while the river carries food into the flooded forest. That is what makes protecting the connections so important.",
+      "hypothesis": "At sunrise, the Amazon feels like a world-waking in every direction. How can one forest hold so many different lives? Because it is a web of relationships, trees, rifters, fungi and animals keep changing one another. A tiny insect can help a towering tree reproduce, while the river carries food into the flooded forest. That is what makes protecting the connection so important.",
+      "duration_seconds": 28.070249433106575,
+      "decode_seconds": 2.006944744000066,
+      "reference_words": 64,
+      "hypothesis_words": 64,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0,
+      "errors": 2,
+      "wer": 0.03125,
+      "operations": [
+        {
+          "operation": "substitution",
+          "reference": "rivers",
+          "hypothesis": "rifters"
+        },
+        {
+          "operation": "substitution",
+          "reference": "connections",
+          "hypothesis": "connection"
+        }
+      ]
+    }
+  ]
+}

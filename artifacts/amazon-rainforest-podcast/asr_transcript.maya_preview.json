@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "model": "OpenAI Whisper tiny.en, sherpa-onnx float32 ONNX conversion",
+  "model_source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-tiny.en.tar.bz2",
+  "model_license": "MIT (Whisper)",
+  "model_signature": "{\"decoder\": \"54d5a5fd2a757175aeb70a837a8404fc9c31b659610724694f5a0e2c51715f94\", \"encoder\": \"dc7de696432d97a3d64387800b230ac69d18e5e4efea0eec0613209dd8b7b0c9\", \"tokens\": \"306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930\"}",
+  "model_sha256": {
+    "encoder": "dc7de696432d97a3d64387800b230ac69d18e5e4efea0eec0613209dd8b7b0c9",
+    "decoder": "54d5a5fd2a757175aeb70a837a8404fc9c31b659610724694f5a0e2c51715f94",
+    "tokens": "306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930"
+  },
+  "runtime_version": "1.13.6",
+  "provider": "cpu",
+  "threads": 2,
+  "expected_turns": 1,
+  "evaluated_turns": 1,
+  "cached_turns_this_run": 0,
+  "reference_words": 20,
+  "errors": 0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "word_error_rate": 0.0,
+  "word_accuracy_one_minus_wer": 1.0,
+  "audio_seconds_evaluated": 7.836462585034013,
+  "decode_seconds_total": 0.5889764019999575,
+  "model_load_seconds_this_run": 0.36077249800007394,
+  "wall_seconds_this_run": 0.9532425880000801,
+  "cpu_seconds_this_run": 1.5007541770000001,
+  "peak_process_ram_bytes": 370155520,
+  "normalization": "Lowercase, accents/punctuation removed, apostrophes removed within words, digits expanded with num2words, hyphens split. Levenshtein word alignment, deterministic substitution/deletion/insertion tie order.",
+  "limitations": "Whisper tiny.en errors include recognition mistakes. WER measures this model's agreement with the reference and cannot establish naturalness, speaker identity, pronunciation correctness, or perceived quality. No subjective listening score was measured.",
+  "turns": [
+    {
+      "id": "single",
+      "speaker": null,
+      "file": "previews/maya_speed_0.9.wav",
+      "audio_sha256": "090fa1d18ac0ed0f16baa1b53d909222d180c5eac624abbae93915d1b0ca4fb1",
+      "reference": "Imagine waking before sunrise. The air is warm, and the forest is already alive. What makes this place so extraordinary?",
+      "hypothesis": "Imagine waking before sunrise, the air is warm and the forest is already alive. What makes this place so extraordinary?",
+      "duration_seconds": 7.836462585034013,
+      "decode_seconds": 0.5889764019999575,
+      "reference_words": 20,
+      "hypothesis_words": 20,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 0,
+      "errors": 0,
+      "wer": 0.0,
+      "operations": []
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "raw_input": "artifacts/amazon-rainforest-podcast/raw_conversation.wav",
+  "raw_sample_rate": 22050,
+  "raw_duration_seconds": 1240.8039455782314,
+  "tempo_ratio": 1.0340032879818595,
+  "resampling": "48 kHz delivery export preserves source fidelity limits",
+  "ambience": "Original deterministic procedural filtered noise, synthetic chirps and synthesized music",
+  "ambience_seed": 729104,
+  "ambience_external_recordings": false,
+  "master_target": {
+    "integrated_lufs": -16,
+    "true_peak_dbtp": -1.2,
+    "channels": 2,
+    "sample_rate": 48000
+  },
+  "files": {
+    "amazon_rainforest_clean.wav": {
+      "duration_seconds": 1200.0016875,
+      "sample_rate": 48000,
+      "channels": 2,
+      "file_bytes": 345600714,
+      "sha256": "227ae55411876147d870b16a07c26a831fe456cecddeb3fab2e593a5e16b7002",
+      "nonfinite_samples": 0,
+      "sample_peak_dbfs": -1.1998396722638558,
+      "full_scale_samples": 0,
+      "longest_quiet_run_seconds_at_minus55_dbfs": 0.7,
+      "quiet_fraction_at_minus55_dbfs": 0.024583333333333332,
+      "loudness": {
+        "input_i": -16.0,
+        "input_tp": -1.2,
+        "input_lra": 3.3,
+        "input_thresh": -26.11,
+        "output_i": -15.96,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.06,
+        "normalization_type": "dynamic",
+        "target_offset": -0.04
+      },
+      "true_peak_passed": true,
+      "playable_decode_passed": true,
+      "premaster_loudness": {
+        "input_i": -22.87,
+        "input_tp": -6.88,
+        "input_lra": 3.2,
+        "input_thresh": -32.97,
+        "output_i": -16.06,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.16,
+        "normalization_type": "dynamic",
+        "target_offset": 0.06
+      }
+    },
+    "amazon_rainforest_clean.mp3": {
+      "duration_seconds": 1200.0016875,
+      "sample_rate": 48000,
+      "channels": 2,
+      "file_bytes": 28801903,
+      "sha256": "f9016299ea2521d0f41feefad8bce1fef234dda0b6169e50691b7f8167d7ed83",
+      "nonfinite_samples": 0,
+      "sample_peak_dbfs": -1.4487704957495973,
+      "full_scale_samples": 0,
+      "longest_quiet_run_seconds_at_minus55_dbfs": 0.7,
+      "quiet_fraction_at_minus55_dbfs": 0.024583333333333332,
+      "loudness": {
+        "input_i": -16.27,
+        "input_tp": -1.44,
+        "input_lra": 3.2,
+        "input_thresh": -26.37,
+        "output_i": -15.96,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.06,
+        "normalization_type": "dynamic",
+        "target_offset": -0.04
+      },
+      "true_peak_passed": true,
+      "playable_decode_passed": true,
+      "mp3_encoder_gain_db": 0.0
+    },
+    "amazon_rainforest_cinematic.wav": {
+      "duration_seconds": 1200.0016875,
+      "sample_rate": 48000,
+      "channels": 2,
+      "file_bytes": 345600714,
+      "sha256": "7aa3238639fceca64f3b63f3f7fdaf3feb8857647a235a4394312ee408ebe0e8",
+      "nonfinite_samples": 0,
+      "sample_peak_dbfs": -1.1998396722638558,
+      "full_scale_samples": 0,
+      "longest_quiet_run_seconds_at_minus55_dbfs": 0.7,
+      "quiet_fraction_at_minus55_dbfs": 0.020833333333333332,
+      "loudness": {
+        "input_i": -16.0,
+        "input_tp": -1.2,
+        "input_lra": 3.2,
+        "input_thresh": -26.11,
+        "output_i": -15.96,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.07,
+        "normalization_type": "dynamic",
+        "target_offset": -0.04
+      },
+      "true_peak_passed": true,
+      "playable_decode_passed": true,
+      "premaster_loudness": {
+        "input_i": -22.87,
+        "input_tp": -6.87,
+        "input_lra": 3.2,
+        "input_thresh": -32.98,
+        "output_i": -16.06,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.17,
+        "normalization_type": "dynamic",
+        "target_offset": 0.06
+      }
+    },
+    "amazon_rainforest_cinematic.mp3": {
+      "duration_seconds": 1200.0016875,
+      "sample_rate": 48000,
+      "channels": 2,
+      "file_bytes": 28801903,
+      "sha256": "1a3520959da5d12012431a61ab77ef3b95447feb7fdc63baf07b18a2fb5412f2",
+      "nonfinite_samples": 0,
+      "sample_peak_dbfs": -1.4443723192317663,
+      "full_scale_samples": 0,
+      "longest_quiet_run_seconds_at_minus55_dbfs": 0.7,
+      "quiet_fraction_at_minus55_dbfs": 0.021,
+      "loudness": {
+        "input_i": -16.27,
+        "input_tp": -1.44,
+        "input_lra": 3.2,
+        "input_thresh": -26.38,
+        "output_i": -15.96,
+        "output_tp": -1.2,
+        "output_lra": 3.2,
+        "output_thresh": -26.07,
+        "normalization_type": "dynamic",
+        "target_offset": -0.04
+      },
+      "true_peak_passed": true,
+      "playable_decode_passed": true,
+      "mp3_encoder_gain_db": 0.0
+    }
+  },
+  "speaker_balancing": {
+    "status": "applied",
+    "method": "constant gain per speaker from concatenated measured speaking turns",
+    "target_integrated_lufs_before_program_master": -22.83,
+    "speakers": {
+      "Alex": {
+        "original_integrated_lufs": -20.22,
+        "constant_gain_db": -2.6099999999999994,
+        "balanced_integrated_lufs": -22.83,
+        "turns": 51
+      },
+      "Maya": {
+        "original_integrated_lufs": -25.44,
+        "constant_gain_db": 2.610000000000003,
+        "balanced_integrated_lufs": -22.83,
+        "turns": 50
+      }
+    }
+  },
+  "duration_target_passed": true,
+  "navigation": {
+    "chapters": 10,
+    "subtitle_cues": 283,
+    "subtitle_timing": "interpolated within generated turn; not word aligned"
+  }
+}
