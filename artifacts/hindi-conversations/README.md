@@ -7,6 +7,8 @@ Two original conversations between fictional speakers, generated locally with Su
 | बारिश और चाय | F2 and M1 | 0:43 | [MP3](baarish-aur-chai.mp3) · [Transcript](baarish-aur-chai.md) |
 | अमेज़न की पहेली | F4 and M4 | 0:36 | [MP3](amazon-ki-paheli.mp3) · [Transcript](amazon-ki-paheli.md) |
 
+The chai dialogue also has a second recording with AI4Bharat’s Hindi model. [Compare both recordings](hindi-voice-comparison.md)
+
 Each speaker has a consistent voice. Short lines are synthesized as individual turns, with quiet edges trimmed and speaker levels matched before mastering. The final files are mono 44.1 kHz MP3 at 192 kbps, around −19 LUFS. The accompanying JSON files record each take’s settings, source hash, timestamps and export measurements.
 
 ## Model and provenance
