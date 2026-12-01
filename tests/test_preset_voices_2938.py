@@ -15,11 +15,21 @@ def _tts():
 
 def test_catalogue_lists_supertonic3_presets():
     entries = {e["id"]: e for e in _tts().list_backends()}
-    from engines.supertonic3 import constants
-
     entry = entries["supertonic3"]
-    assert entry["preset_voices"] == constants.VOICE_PRESETS
-    assert entry["default_voice"] == constants.DEFAULT_VOICE
+    assert entry["preset_voices"] == [
+        "M1", "M2", "M3", "M4", "M5", "F1", "F2", "F3", "F4", "F5",
+    ]
+    assert entry["default_voice"] == "M1"
+
+
+def test_supertonic3_forwards_selected_hindi_voice(monkeypatch):
+    from engines.supertonic3.backend import Supertonic3Backend
+    from services.subprocess_backend import SubprocessBackend
+
+    monkeypatch.setattr(SubprocessBackend, "generate", lambda self, text, **kw: kw)
+    options = Supertonic3Backend().generate("दो चाय देना।", voice="F2", language="Hindi")
+    assert options["voice"] == "F2"
+    assert options["lang"] == "Hindi"
 
 
 def test_engines_without_presets_list_none():

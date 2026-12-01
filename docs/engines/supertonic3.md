@@ -1,7 +1,7 @@
 # VoiceStudio — Supertonic-3 Engine
 
 Supertonic-3 (Supertone Inc.) is a ~99M-parameter ONNX TTS engine covering
-31 languages with 7 preset voices at native 44.1 kHz. It is CPU-only by
+31 languages with 10 preset voices at native 44.1 kHz. It is CPU-only by
 design — pure ONNX Runtime on the CPU execution provider, with no CUDA or
 MPS path in the upstream SDK — and runs in its own sidecar process so
 crashes and cold init never block the rest of VoiceStudio.
@@ -40,10 +40,15 @@ against. See [downloading-models.md](../downloading-models.md).
 
 ## Voices
 
-Seven preset voices are surfaced: `M1` (default), `M3`, `M4`, `M5`, `F3`,
-`F4`, `F5`. The SDK itself accepts the full `M1`–`M5` / `F1`–`F5` set if a
-caller passes one explicitly; unknown ids fall back to the default with a
-log line.
+Choose any of the ten built-in styles, `M1` through `M5` and `F1` through
+`F5`. The default is `M1`.
+
+For the rainy-day Hindi conversation, set **Language** to **Hindi** and
+choose **F2** for Neha or **M1** for Aman. The Amazon conversation uses
+**F4** and **M4**. On iOS and Android, install **Supertonic 3** from the
+on-device model catalogue. The Speech screen numbers the presets in pack
+order. F2 and M1 are **Preset voice 2** and **Preset voice 6**. F4 and M4
+are **Preset voice 4** and **Preset voice 9**.
 
 In the Clone composer, choose a voice from the searchable **Preset voice** menu.
 The current voice remains selected when you open the menu and press Enter;

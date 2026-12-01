@@ -78,7 +78,7 @@ class Supertonic3Backend(SubprocessBackend):
     """
 
     id = "supertonic3"
-    display_name = "Supertonic-3 (31 langs, CPU ONNX, 7 preset voices, OpenRAIL-M)"
+    display_name = "Supertonic-3 (31 langs, CPU ONNX, 10 preset voices, OpenRAIL-M)"
     supports_voice_design = False  # preset voices only
     supports_cloning = False  # preset voices only; generate() never reads ref_audio
     # num_step forwards to the SDK's total_steps; guidance has no counterpart
